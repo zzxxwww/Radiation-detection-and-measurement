@@ -1,0 +1,11 @@
+# Dimension 1: sections
+source: D:\learn\辐射探测与测量课程资料\实验课\2-3闪烁探测器的认识\课堂笔记.docx
+syntax: SECTION is OOXML data and API_SECTION is python-docx data.
+section_defaults: columns={"space":"425","num":"1"}, height=16838, margins={"top":"1440","right":"1800","bottom":"1440","left":"1800","header":"851","footer":"992","gutter":"0"}, orientation="portrait", page_size={"w":"11906","h":"16838"}, part="word/document.xml", width=11906
+api_section_defaults: footer_distance=992, header_distance=851, height=16838, margin_bottom=1440, margin_left=1800, margin_right=1800, margin_top=1440, orientation="PORTRAIT (0)", start="NEW_PAGE (2)", width=11906
+omitted: record_type; repeated defaults; raw sectPr XML.
+normalized: geometry is in twips.
+
+[SECTION1]
+
+[API_SECTION1]

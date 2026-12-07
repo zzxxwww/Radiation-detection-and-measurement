@@ -1,0 +1,143 @@
+# Dimension 5: table structure
+source: D:\learn\辐射探测与测量课程资料\实验课\2-4半导体探测器的认识\认知实验报告模板.docx
+location_base: /word/document.xml/w:body/
+syntax: [T<n>] starts a table, [R<n>] a row, and [C<n>] a cell; listed defaults apply when omitted; null means unset/inherited.
+layout: layout_type reports the direct OOXML declaration: floating (w:tblpPr present), inline (absent), or unknown (not extracted). Word may ignore this declaration when rendering. positioning preserves the original w:tblpPr attribute values. For tblpX, tblpY and *FromText, unitless integers are in twips. Values with a unit suffix use that unit. overlap is the literal w:tblOverlap/@w:val.
+table_defaults: cell_margin=w:tblCellMar(w:top(w:w="0",w:type="dxa"),w:left(w:w="108",w:type="dxa"),w:bottom(w:w="0",w:type="dxa"),w:right(w:w="108",w:type="dxa")), nesting_level=0, part="word/document.xml", section_index=1, style="6", width={"w":"0","type":"auto"}
+row_defaults: height={"val":"567","hRule":"exact"}
+cell_defaults: paragraphs=1
+definitions: @v1 row.height={"val":"1917","hRule":"atLeast"}; @v2 cell.width={"w":"1701","type":"dxa"}; @v3 cell.width={"w":"6533","type":"dxa"}; @v4 cell.borders=w:tcBorders(w:bottom(w:val="single",w:color="auto",w:sz="4",w:space="0")); @v5 cell.width={"w":"8234","type":"dxa"}; @v6 cell.width={"w":"2410","type":"dxa"}; @v7 cell.width={"w":"1276","type":"dxa"}; @v8 cell.width={"w":"2847","type":"dxa"}; @v9 cell.borders=w:tcBorders(w:top(w:val="single",w:color="auto",w:sz="4",w:space="0")); @v10 cell.width={"w":"8165","type":"dxa"}
+text_policy: full text is emitted without truncation.
+omitted: record_type=table; repeated defaults; table text because it is the ordered concatenation of cell text; raw table XML.
+normalized: loc is relative to location_base; @v references definitions; border and margin XML are losslessly compacted by tag and attributes.
+
+[T1 loc=4 layout_type=inline borders=w:tblBorders(w:top(w:val="none",w:color="auto",w:sz="0",w:space="0"),w:left(w:val="none",w:color="auto",w:sz="0",w:space="0"),w:bottom(w:val="none",w:color="auto",w:sz="0",w:space="0"),w:right(w:val="none",w:color="auto",w:sz="0",w:space="0"),w:insideH(w:val="none",w:color="auto",w:sz="0",w:space="0"),w:insideV(w:val="none",w:color="auto",w:sz="0",w:space="0")) grid=[{"w":"1021"},{"w":"680"},{"w":"2410"},{"w":"317"},{"w":"959"},{"w":"2847"}]]
+
+[R1]
+[C1 width=@v2 colspan="2"]
+实验名称
+[C2 width=@v3 colspan="4" borders=@v4]
+气体探测器的认识
+
+[R2]
+[C1 width=@v5 colspan="6"]
+<empty/>
+
+[R3]
+[C1 width=@v2 colspan="2"]
+学院
+[C2 width=@v3 colspan="4" borders=@v4 valign="center"]
+物理学院
+
+[R4]
+[C1 width=@v5 colspan="6"]
+<empty/>
+
+[R5]
+[C1 width=@v2 colspan="2"]
+年级与专业
+[C2 width=@v3 colspan="4" borders=@v4 valign="center"]
+2024级核工程与核技术专业
+
+[R6]
+[C1 width=@v5 colspan="6"]
+<empty/>
+
+[R7]
+[C1 width=@v2 colspan="2"]
+指导教师
+[C2 width=@v3 colspan="4" borders=@v4 valign="center"]
+覃雪
+
+[R8]
+[C1 width=@v5 colspan="6"]
+<empty/>
+
+[R9]
+[C1 width=@v2 colspan="2"]
+学生姓名
+[C2 width=@v6 borders=@v4 valign="center"]
+张晓旺
+[C3 width=@v7 colspan="2"]
+学号
+[C4 width=@v8 borders=@v4 valign="center"]
+2024141220189
+
+[R10]
+[C1 width=@v2 colspan="2"]
+<empty/>
+[C2 width=@v6 borders=@v9]
+<empty/>
+[C3 width=@v7 colspan="2"]
+<empty/>
+[C4 width=@v8 borders=@v9]
+<empty/>
+
+[R11]
+[C1 width=@v2 colspan="2"]
+上课教室
+[C2 width=@v6 borders=@v4 valign="center"]
+核工楼
+[C3 width=@v7 colspan="2"]
+上课时间
+[C4 width=@v8 borders=@v4 valign="center"]
+<empty/>
+
+[R12]
+[C1 width=@v2 colspan="2"]
+<empty/>
+[C2 width=@v6 borders=@v9]
+<empty/>
+[C3 width=@v7 colspan="2"]
+<empty/>
+[C4 width=@v8 borders=@v9]
+<empty/>
+
+[R13 height={"val":"275","hRule":"atLeast"}]
+[C1 width={"w":"1021","type":"dxa"}]
+<empty/>
+[C2 width={"w":"3090","type":"dxa"} colspan="2"]
+<empty/>
+[C3 width={"w":"317","type":"dxa"}]
+<empty/>
+[C4 width={"w":"3806","type":"dxa"} colspan="2"]
+2026年   11  月  19 日
+
+[T2 loc=9 layout_type=inline borders=w:tblBorders(w:top(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:left(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:bottom(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:right(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:insideH(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:insideV(w:val="single",w:color="auto",w:sz="4",w:space="0")) grid=[{"w":"8165"}]]
+
+[R1 height={"val":"1829","hRule":"atLeast"}]
+[C1 paragraphs=2 width=@v10]
+实验目的
+
+
+[R2 height={"val":"1960","hRule":"atLeast"}]
+[C1 paragraphs=2 width=@v10]
+实验原理及内容
+
+
+[R3 height={"val":"1854","hRule":"atLeast"}]
+[C1 paragraphs=2 width=@v10]
+主要实验仪器
+
+
+[R4 height={"val":"1830","hRule":"atLeast"}]
+[C1 paragraphs=4 width=@v10]
+实验步骤及数据记录
+
+
+
+
+[R5 height={"val":"1934","hRule":"atLeast"}]
+[C1 paragraphs=2 width=@v10]
+数据分析及实验结果
+
+
+[R6 height=@v1]
+[C1 paragraphs=3 width=@v10]
+思考题
+
+
+
+[R7 height=@v1]
+[C1 paragraphs=2 width=@v10]
+实验成果分析及建议

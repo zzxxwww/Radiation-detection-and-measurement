@@ -1,0 +1,229 @@
+# Dimension 2: paragraph layout
+source: D:\learn\辐射探测与测量课程资料\实验课\2-3闪烁探测器的认识\课堂笔记.docx
+location_base: /word/document.xml/w:body/
+syntax: [P<n> ...] starts a paragraph; listed defaults apply when omitted; other missing attributes are unset/inherited; null overrides a default with unset/inherited.
+defaults: keep_lines=false, keep_next=false, page_break=false, part="word/document.xml", spacing={"line":"360","lineRule":"auto"}, widow=false
+definitions: none
+text_policy: full text is emitted without truncation.
+omitted: record_type=paragraph; repeated default values; xpath because it equals location; raw XML.
+normalized: loc is body[/row/cell/block] indexes relative to location_base; @v references definitions; line_spacing duplicates spacing.line; border XML is losslessly compacted by tag and attributes.
+
+[P1 section=1 loc=1]
+闪烁探测器的工作原理
+
+[P2 section=1 loc=2]
+闪烁体分类
+
+[P3 section=1 loc=3]
+碘化钠
+
+[P4 section=1 loc=4]
+塑闪
+
+[P5 section=1 loc=5]
+硫化锌 主要测重带电粒子 只能测计数 不能测能谱
+
+[P6 section=1 loc=6]
+液体：不能测重带电粒子，封装
+BGO 光产额低 能量分辨率差
+
+[P7 section=1 loc=7]
+溴化镧 能量分辨率高 2%-3% 成本高 本底高
+
+[P8 section=1 loc=8]
+GAGG 不潮解 
+
+[P9 section=1 loc=9]
+发射光谱
+
+[P10 section=1 loc=10]
+发射光谱为连续谱，要与光阴极的相匹配
+
+[P11 section=1 loc=11]
+闪烁体和光电倍增管之间加硅脂，减少全反射
+
+[P12 section=1 loc=12]
+温度对闪烁体的影响 能量线性 
+
+[P13 section=1 loc=13]
+闪烁体的选择
+
+[P14 section=1 loc=14]
+发射光谱和吸收光谱不重叠
+
+[P15 section=1 loc=15]
+<empty/>
+
+[P16 section=1 loc=16]
+光电倍增器件
+
+[P17 section=1 loc=17]
+<empty/>
+
+[P18 section=1 loc=18]
+光电倍增管
+
+[P19 section=1 loc=19]
+光阴极的光谱响应、放大倍数、暗电流和噪声（热电子，残余气体的激发和电离、工艺）
+
+[P20 section=1 loc=20]
+使用注意事项：遮光使用、光屏蔽、高压极性
+
+[P21 section=1 loc=21]
+环境影响：电磁场、温度、辐照
+
+[P22 section=1 loc=22]
+<empty/>
+
+[P23 section=1 loc=23]
+SIPM
+
+[P24 section=1 loc=24]
+磁场下几乎无影响
+
+[P25 section=1 loc=25]
+<empty/>
+
+[P26 section=1 loc=26]
+<empty/>
+
+[P27 section=1 loc=27]
+<empty/>
+
+[P28 section=1 loc=28]
+<empty/>
+
+[P29 section=1 loc=29]
+实验 常见闪烁体探测器的使用
+
+[P30 section=1 loc=30]
+碘化钠探测器
+
+[P31 section=1 loc=31]
+低压：前置放大器
+
+[P32 section=1 loc=32]
+高压：光电倍增管
+
+[P33 section=1 loc=33 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[33]/w:r/w:drawing"}]]
+<empty/>
+
+[P34 section=1 loc=34]
+示波器观察信号
+
+[P35 section=1 loc=35]
+幅度有高有低（与盖革管相比）
+
+[P36 section=1 loc=36]
+宽度：几微秒
+
+[P37 section=1 loc=37]
+上升时间：几百纳秒
+
+[P38 section=1 loc=38]
+一体化能谱仪
+
+[P39 section=1 loc=39]
+实验一:不同高压下全谱计数的变化
+
+[P40 section=1 loc=40]
+10S
+
+[P41 section=1 loc=41]
+实验二
+
+[P42 section=1 loc=42]
+碘化钠-铯137
+
+[P43 section=1 loc=43]
+画图，说明每个峰都是什么
+
+[P44 section=1 loc=44]
+反散射峰 内转换电子的峰32KeV（最左侧）
+
+[P45 section=1 loc=45 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[45]/w:r/w:drawing"}]]
+<empty/>
+
+[P46 section=1 loc=46]
+如果放到铅罐中，会产生一个80几kev的峰，是铅罐被激发，特征X射线
+
+[P47 section=1 loc=47 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[47]/w:r/w:drawing"}]]
+<empty/>
+
+[P48 section=1 loc=48]
+<empty/>
+
+[P49 section=1 loc=49]
+Co60
+
+[P50 section=1 loc=50 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[50]/w:r/w:drawing"}]]
+<empty/>
+
+[P51 section=1 loc=51]
+<empty/>
+
+[P52 section=1 loc=52]
+Na22
+
+[P53 section=1 loc=53 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[53]/w:r/w:drawing"}]]
+<empty/>
+
+[P54 section=1 loc=54]
+<empty/>
+
+[P55 section=1 loc=55]
+最右边的小峰，和峰
+
+[P56 section=1 loc=56]
+<empty/>
+
+[P57 section=1 loc=57]
+碘化钠的本底
+
+[P58 section=1 loc=58]
+<empty/>
+
+[P59 section=1 loc=59]
+溴化镧探测器
+
+[P60 section=1 loc=60]
+本底
+
+[P61 section=1 loc=61]
+探测器坏掉了
+
+[P62 section=1 loc=62]
+<empty/>
+
+[P63 section=1 loc=63]
+塑料闪烁器
+
+[P64 section=1 loc=64]
+中子和γ的甄别
+
+[P65 section=1 loc=65]
+电荷积分法
+
+[P66 section=1 loc=66 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"0","w:name":"_GoBack"},"location":"/w:document/w:body/w:p[66]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"0"},"location":"/w:document/w:body/w:p[66]/w:bookmarkEnd"}]]
+如何测中子能谱？
+
+[P67 section=1 loc=67]
+利用伴随的伽马进行标定
+
+[P68 section=1 loc=68]
+用塑闪测γ，没有全能峰，只有康普顿坪，用康普顿边缘进行能量标定
+
+[P69 section=1 loc=69]
+<empty/>
+
+[P70 section=1 loc=70]
+硫化锌
+
+[P71 section=1 loc=71]
+<empty/>
+
+[P72 section=1 loc=72]
+Am241
+
+[P73 section=1 loc=73]
+5.486 Mev 只能拿到计数

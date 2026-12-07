@@ -1,0 +1,1728 @@
+# Dimension 2: paragraph layout
+source: D:\learn\辐射探测与测量课程资料\实验课\2-2气体探测器的认识\实验报告—气体探测器的认识（张晓旺）.docx
+location_base: /word/document.xml/w:body/
+syntax: [P<n> ...] starts a paragraph; listed defaults apply when omitted; other missing attributes are unset/inherited; null overrides a default with unset/inherited.
+defaults: align="center", part="word/document.xml", spacing={"before":"20","after":"20","line":"240","lineRule":"auto"}
+definitions: @v1 spacing={"line":"1000","lineRule":"exact"}; @v2 spacing={"line":"500","lineRule":"exact"}; @v3 tabs=[{"val":"left","pos":"7345"}]; @v4 numbering={"num_id":"1","level":"0"}; @v5 spacing={"before":"0","after":"80","line":"300","lineRule":"auto"}; @v6 spacing={"before":"0","after":"60","line":"300","lineRule":"auto"}; @v7 spacing={"before":"0","after":"160","line":"300","lineRule":"auto"}; @v8 spacing={"before":"0","after":"40","line":"300","lineRule":"auto"}; @v9 spacing={"before":"80","after":"40"}
+text_policy: full text is emitted without truncation.
+omitted: record_type=paragraph; repeated default values; xpath because it equals location; raw XML.
+normalized: loc is body[/row/cell/block] indexes relative to location_base; @v references definitions; line_spacing duplicates spacing.line; border XML is losslessly compacted by tag and attributes.
+
+[P1 section=1 loc=1 spacing={"line":"2360","lineRule":"exact"} special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[1]/w:r[1]/w:drawing"},{"tag":"w:drawing","location":"/w:document/w:body/w:p[1]/w:r[2]/w:drawing"}]]
+<empty/>
+
+[P2 section=1 loc=2 spacing=@v1]
+实验报告
+
+[P3 section=1 loc=3 spacing=@v1]
+<empty/>
+
+[P4 section=1 table=1 row=1 cell=1 loc=4/1/1/2 align="distribute" spacing=null]
+实验名称
+
+[P5 section=1 table=1 row=1 cell=2 loc=4/1/2/2 spacing=@v2]
+气体探测器的认识
+
+[P6 section=1 table=1 row=2 cell=1 loc=4/2/1/2 spacing=@v2 align=null]
+<empty/>
+
+[P7 section=1 table=1 row=3 cell=1 loc=4/3/1/2 align="distribute" spacing=null]
+学院
+
+[P8 section=1 table=1 row=3 cell=2 loc=4/3/2/2 spacing=null]
+物理学院
+
+[P9 section=1 table=1 row=4 cell=1 loc=4/4/1/2 spacing=null align=null]
+<empty/>
+
+[P10 section=1 table=1 row=5 cell=1 loc=4/5/1/2 align="distribute" spacing=null]
+年级与专业
+
+[P11 section=1 table=1 row=5 cell=2 loc=4/5/2/2 spacing=null]
+2024级核工程与核技术专业
+
+[P12 section=1 table=1 row=6 cell=1 loc=4/6/1/2 spacing=null align=null]
+<empty/>
+
+[P13 section=1 table=1 row=7 cell=1 loc=4/7/1/2 align="distribute" spacing=null]
+指导教师
+
+[P14 section=1 table=1 row=7 cell=2 loc=4/7/2/2 spacing=null]
+覃雪
+
+[P15 section=1 table=1 row=8 cell=1 loc=4/8/1/2 spacing=null align=null]
+<empty/>
+
+[P16 section=1 table=1 row=9 cell=1 loc=4/9/1/2 align="distribute" spacing=null]
+学生姓名
+
+[P17 section=1 table=1 row=9 cell=2 loc=4/9/2/2 spacing=null]
+张晓旺
+
+[P18 section=1 table=1 row=9 cell=3 loc=4/9/3/2 align="distribute" spacing=null]
+学号
+
+[P19 section=1 table=1 row=9 cell=4 loc=4/9/4/2 spacing=null]
+2024141220189
+
+[P20 section=1 table=1 row=10 cell=1 loc=4/10/1/2 spacing=null align=null]
+<empty/>
+
+[P21 section=1 table=1 row=10 cell=2 loc=4/10/2/2 spacing=null align=null]
+<empty/>
+
+[P22 section=1 table=1 row=10 cell=3 loc=4/10/3/2 spacing=null align=null]
+<empty/>
+
+[P23 section=1 table=1 row=10 cell=4 loc=4/10/4/2 spacing=null align=null]
+<empty/>
+
+[P24 section=1 table=1 row=11 cell=1 loc=4/11/1/2 align="distribute" spacing=null]
+上课教室
+
+[P25 section=1 table=1 row=11 cell=2 loc=4/11/2/2 spacing=null]
+核工楼102
+
+[P26 section=1 table=1 row=11 cell=3 loc=4/11/3/2 align="distribute" spacing=null]
+上课时间
+
+[P27 section=1 table=1 row=11 cell=4 loc=4/11/4/2 spacing=null]
+十二周周三下午
+
+[P28 section=1 table=1 row=12 cell=1 loc=4/12/1/2 spacing=null align=null]
+<empty/>
+
+[P29 section=1 table=1 row=12 cell=2 loc=4/12/2/2 spacing=null align=null]
+<empty/>
+
+[P30 section=1 table=1 row=12 cell=3 loc=4/12/3/2 spacing=null align=null]
+<empty/>
+
+[P31 section=1 table=1 row=12 cell=4 loc=4/12/4/2 spacing=null align=null]
+<empty/>
+
+[P32 section=1 table=1 row=13 cell=1 loc=4/13/1/2 align="distribute" spacing=null]
+<empty/>
+
+[P33 section=1 table=1 row=13 cell=2 loc=4/13/2/2 align="distribute" spacing=null]
+<empty/>
+
+[P34 section=1 table=1 row=13 cell=3 loc=4/13/3/2 align="distribute" spacing=null]
+<empty/>
+
+[P35 section=1 table=1 row=13 cell=4 loc=4/13/4/2 align="right" spacing=null]
+2026年11月19日
+
+[P36 section=1 loc=5 spacing=@v2 tabs=@v3 align=null]
+	
+
+[P37 section=1 loc=6 spacing=@v2 tabs=@v3 align=null]
+<empty/>
+
+[P38 section=1 loc=7 spacing=@v2 tabs=@v3 align=null]
+<empty/>
+
+[P39 section=1 loc=8 spacing=@v2 tabs=@v3 align=null]
+<empty/>
+
+[P40 section=1 table=2 row=1 cell=1 loc=9/1/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+实验目的
+
+[P41 section=1 table=2 row=1 cell=1 loc=9/1/1/3 spacing=@v5 align=null]
+（1）认识几种常用的气体探测器，了解气体探测器的工作原理。
+
+[P42 section=1 table=2 row=1 cell=1 loc=9/1/1/4 spacing=@v5 align=null]
+（2）认识气体探测器测量系统的组成部分。
+
+[P43 section=1 table=2 row=1 cell=1 loc=9/1/1/5 spacing=@v5 align=null]
+（3）认识气体探测器的工作条件、性能指标等。
+
+[P44 section=1 table=2 row=2 cell=1 loc=9/2/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+实验原理及内容
+
+[P45 section=1 table=2 row=2 cell=1 loc=9/2/1/3 spacing=@v5 align=null]
+实验一：电离室饱和曲线测量
+
+[P46 section=1 table=2 row=2 cell=1 loc=9/2/1/4 spacing=@v6 align=null]
+1.实验内容
+
+[P47 section=1 table=2 row=2 cell=1 loc=9/2/1/5 indent={"firstLine":"480"} spacing=@v5 align=null]
+本实验保持放射源的辐射强度恒定，通过改变电离室所加的工作高压，逐点测定与之对应的输出电流，并据此绘出电流随电压变化的饱和曲线，进而讨论曲线的分区情况及各段的物理成因。所用电离室充入70%Kr与30%Xe的混合气体，外壳为3 mm厚的不锈钢壁。
+
+[P48 section=1 table=2 row=2 cell=1 loc=9/2/1/6 spacing=@v6 align=null]
+2.实验原理
+
+[P49 section=1 table=2 row=2 cell=1 loc=9/2/1/7 indent={"firstLine":"480"} spacing=@v5 align=null]
+当射线射入电离室的灵敏体积时，气体分子被电离而生成电子-离子对；这些带电粒子在两极间电场的驱动下分别向阳极和阴极漂移，最终被电极收集，在回路中表现为输出电流。随外加电压由低到高，离子收集特性曲线依次呈现复合区、饱和区、正比区与G-M区。电流大小与单位时间内实际收集到的离子对数成正比，可写成I=e·dN/dt。其中饱和区内复合已基本消失，射线所产生的离子对几乎全部被收集，电流不再随电压增加而改变，电离室即工作在这一区域。
+
+[P50 section=1 table=2 row=2 cell=1 loc=9/2/1/8 spacing=@v5 align=null]
+实验二：使用示波器观测G-M计数管输出信号随高压变化的关系
+
+[P51 section=1 table=2 row=2 cell=1 loc=9/2/1/9 spacing=@v6 align=null]
+1.实验内容
+
+[P52 section=1 table=2 row=2 cell=1 loc=9/2/1/10 indent={"firstLine":"480"} spacing=@v5 align=null]
+实验中先完成装置连线，将60Co或137Cs放射源位置固定，随后改变工作高压，借助示波器观察输出脉冲在幅度和波形上的变化，并对不同高压以及不同放射源条件下的信号进行比较。
+
+[P53 section=1 table=2 row=2 cell=1 loc=9/2/1/11 spacing=@v6 align=null]
+2.实验原理
+
+[P54 section=1 table=2 row=2 cell=1 loc=9/2/1/12 indent={"firstLine":"480"} spacing=@v5 align=null]
+G-M计数管工作于自持放电区，一旦触发，电子雪崩便会扩展到整个灵敏体积。因此其输出脉冲的幅度主要取决于工作高压与计数管自身的结构特性，并不随入射粒子的种类和能量而改变。高压越高脉冲幅度越大；而在同一高压下，无论使用何种放射源，脉冲幅度都大致相同，这也决定了G-M管只能用于计数、不能分辨能量。
+
+[P55 section=1 table=2 row=2 cell=1 loc=9/2/1/13 spacing=@v5 align=null]
+实验三：使用多道分析器测量G-M计数管输出（微分）脉冲幅度谱
+
+[P56 section=1 table=2 row=2 cell=1 loc=9/2/1/14 spacing=@v6 align=null]
+1.实验内容
+
+[P57 section=1 table=2 row=2 cell=1 loc=9/2/1/15 indent={"firstLine":"480"} spacing=@v5 align=null]
+以60Co和137Cs作为放射源，将G-M计数管与多道分析器相联采集脉冲幅度谱，重点观察三种情况下谱形的变化：正常工作高压、高压在小范围内升高，以及更换不同能量的γ源。
+
+[P58 section=1 table=2 row=2 cell=1 loc=9/2/1/16 spacing=@v6 align=null]
+2.实验原理
+
+[P59 section=1 table=2 row=2 cell=1 loc=9/2/1/17 indent={"firstLine":"480"} spacing=@v5 align=null]
+由于G-M管的雪崩是全局性的，入射粒子携带的能量信息在放电过程中丢失，仪器只记录触发次数，所得幅度谱表现为一个狭窄的单峰。当高压升高时，该峰向高道方向移动；而仅改变γ射线能量时，峰的位置并不发生变化。与之形成对照的是正比计数管，其脉冲幅度与初始电离量成正比，因而具备能量分辨能力。
+
+[P60 section=1 table=2 row=2 cell=1 loc=9/2/1/18 spacing=@v5 align=null]
+实验四：测量G-M计数管的坪曲线
+
+[P61 section=1 table=2 row=2 cell=1 loc=9/2/1/19 spacing=@v6 align=null]
+1.实验内容
+
+[P62 section=1 table=2 row=2 cell=1 loc=9/2/1/20 indent={"firstLine":"480"} spacing=@v5 align=null]
+在保持放射源强度不变的前提下，逐级提高G-M管的工作高压并记录各点的计数率，由所得数据绘制坪曲线，从中确定起始电压、坪长与坪斜等参数。
+
+[P63 section=1 table=2 row=2 cell=1 loc=9/2/1/21 spacing=@v6 align=null]
+2.实验原理
+
+[P64 section=1 table=2 row=2 cell=1 loc=9/2/1/22 indent={"firstLine":"480"} spacing=@v5 align=null]
+当电压低于起始电压时，自持放电尚不能建立，计数几乎为零；电压一旦超过起始电压，计数率便迅速增大。进入坪区后，绝大多数入射粒子都能触发放电，计数率只随电压缓慢增加；若继续升高电压导致猝灭机制失效，计数率将出现急剧上升，此时容易损坏管子。
+
+[P65 section=1 table=2 row=2 cell=1 loc=9/2/1/23 spacing=@v5 align=null]
+实验五：BF3正比计数管测量中子的输出脉冲幅度谱
+
+[P66 section=1 table=2 row=2 cell=1 loc=9/2/1/24 spacing=@v6 align=null]
+1.实验内容
+
+[P67 section=1 table=2 row=2 cell=1 loc=9/2/1/25 indent={"firstLine":"480"} spacing=@v5 align=null]
+让中子入射BF3正比计数管，利用多道分析器获取其输出脉冲幅度谱，并结合管内发生的核反应过程，分析脉冲幅度的大小以及双峰谱形成的原因。
+
+[P68 section=1 table=2 row=2 cell=1 loc=9/2/1/26 spacing=@v6 align=null]
+2.实验原理
+
+[P69 section=1 table=2 row=2 cell=1 loc=9/2/1/27 indent={"firstLine":"480"} spacing=@v5 align=null]
+BF3管探测慢中子基于10B对中子的俘获反应，存在两个分支：n+10B→α+7Li+2.792 MeV（占6.1%），以及n+10B→α+7mLi+2.31 MeV（占93.9%），二者释放的能量并不相同。管内只发生局部的线性雪崩放大，输出脉冲幅度与反应产物的电离能量成正比，两个不同能量的反应分支便在谱上对应两个峰，从而既能探测慢中子，又具有能量分辨的能力。
+
+[P70 section=1 table=2 row=3 cell=1 loc=9/3/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+主要实验仪器
+
+[P71 section=1 table=2 row=3 cell=1 loc=9/3/1/3 spacing=@v5 align=null]
+实验一：电离室饱和曲线测量
+
+[P72 section=1 table=2 row=3 cell=1 loc=9/3/1/4 indent={"firstLine":"480"} spacing=@v5 align=null]
+70%Kr+30%Xe电离室、可调高压电源、静电计、60Co放射源、屏蔽支架。
+
+[P73 section=1 table=2 row=3 cell=1 loc=9/3/1/5 spacing=@v5 align=null]
+实验二：使用示波器观测G-M计数管输出信号随高压变化的关系
+
+[P74 section=1 table=2 row=3 cell=1 loc=9/3/1/6 indent={"firstLine":"480"} spacing=@v5 align=null]
+60Co和137Cs放射源、G-M计数管、前置放大器、一体化定标器（高压电源+定标器）、示波器。
+
+[P75 section=1 table=2 row=3 cell=1 loc=9/3/1/7 spacing=@v5 align=null]
+实验三：使用多道分析器测量G-M计数管输出（微分）脉冲幅度谱
+
+[P76 section=1 table=2 row=3 cell=1 loc=9/3/1/8 indent={"firstLine":"480"} spacing=@v5 align=null]
+60Co和137Cs放射源、G-M计数管、前置放大器、探测器信号分析仪（高压电源、多道分析器）、计算机显示输出。
+
+[P77 section=1 table=2 row=3 cell=1 loc=9/3/1/9 spacing=@v5 align=null]
+实验四：测量G-M计数管的坪曲线
+
+[P78 section=1 table=2 row=3 cell=1 loc=9/3/1/10 indent={"firstLine":"480"} spacing=@v5 align=null]
+G-M计数管、一体化定标器（高压电源、定标器）、前置放大器、60Co放射源。
+
+[P79 section=1 table=2 row=3 cell=1 loc=9/3/1/11 spacing=@v5 align=null]
+实验五：BF3正比计数管测量中子的输出脉冲幅度谱
+
+[P80 section=1 table=2 row=3 cell=1 loc=9/3/1/12 indent={"firstLine":"480"} spacing=@v5 align=null]
+Am-Be中子源、聚乙烯慢化体、BF3正比计数管、前置放大器、一体化能谱仪（高压电源、低压电源、线性放大器、多道分析器、计算机显示输出）。
+
+[P81 section=1 table=2 row=4 cell=1 loc=9/4/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+实验步骤及数据记录
+
+[P82 section=1 table=2 row=4 cell=1 loc=9/4/1/3 spacing=@v5 align=null]
+实验一：电离室饱和曲线测量
+
+[P83 section=1 table=2 row=4 cell=1 loc=9/4/1/4 spacing=@v6 align=null]
+1.实验步骤
+
+[P84 section=1 table=2 row=4 cell=1 loc=9/4/1/5 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）先检查并连接好实验线路，将电离室、可调高压电源与静电计正确相接，放入60Co放射源并采取屏蔽措施。
+
+[P85 section=1 table=2 row=4 cell=1 loc=9/4/1/6 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）把高压从30 V起缓慢向上调节；每调到一个设定电压，等静电计读数稳定后再读取电流，单次测量时长10 s，同一电压下连续记录5个数据，最后以平均值作为该点结果。
+
+[P86 section=1 table=2 row=4 cell=1 loc=9/4/1/7 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）按计划逐步提升电压，使测量点依次覆盖复合区、饱和区和正比区，注意升压幅度不可过大、严禁超过规定上限。
+
+[P87 section=1 table=2 row=4 cell=1 loc=9/4/1/8 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）全部测完后，先将高压缓慢调回零位，再关闭仪器电源。
+
+[P88 section=1 table=2 row=4 cell=1 loc=9/4/1/9 indent={"firstLine":"480"} spacing=@v5 align=null]
+（5）对所得数据进行整理，绘制电流-电压饱和曲线，并结合曲线分析各个工作区的特点。
+
+[P89 section=1 table=2 row=4 cell=1 loc=9/4/1/10 spacing=@v6 align=null]
+2.数据记录
+
+[P90 section=1 table=2 row=4 cell=1 loc=9/4/1/11 spacing=@v7]
+表1电离室输出电流随工作电压变化记录表（单位：pA）
+
+[P91 section=1 table=3 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[1]/*[2]]
+高压（V）
+
+[P92 section=1 table=3 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[2]/*[2]]
+30
+
+[P93 section=1 table=3 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[3]/*[2]]
+50
+
+[P94 section=1 table=3 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[4]/*[2]]
+100
+
+[P95 section=1 table=3 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[5]/*[2]]
+150
+
+[P96 section=1 table=3 row=1 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[6]/*[2]]
+200
+
+[P97 section=1 table=3 row=1 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[7]/*[2]]
+250
+
+[P98 section=1 table=3 row=1 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[8]/*[2]]
+300
+
+[P99 section=1 table=3 row=1 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[9]/*[2]]
+350
+
+[P100 section=1 table=3 row=1 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[1]/w:tc[10]/*[2]]
+400
+
+[P101 section=1 table=3 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[1]/*[2]]
+1
+
+[P102 section=1 table=3 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[2]/*[2]]
+0.003
+
+[P103 section=1 table=3 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[3]/*[2]]
+0.003
+
+[P104 section=1 table=3 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[4]/*[2]]
+3.027
+
+[P105 section=1 table=3 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[5]/*[2]]
+3.150
+
+[P106 section=1 table=3 row=2 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[6]/*[2]]
+3.185
+
+[P107 section=1 table=3 row=2 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[7]/*[2]]
+3.154
+
+[P108 section=1 table=3 row=2 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[8]/*[2]]
+3.154
+
+[P109 section=1 table=3 row=2 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[9]/*[2]]
+3.241
+
+[P110 section=1 table=3 row=2 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[2]/w:tc[10]/*[2]]
+3.278
+
+[P111 section=1 table=3 row=3 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[1]/*[2]]
+2
+
+[P112 section=1 table=3 row=3 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[2]/*[2]]
+0.004
+
+[P113 section=1 table=3 row=3 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[3]/*[2]]
+0.003
+
+[P114 section=1 table=3 row=3 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[4]/*[2]]
+3.001
+
+[P115 section=1 table=3 row=3 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[5]/*[2]]
+3.185
+
+[P116 section=1 table=3 row=3 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[6]/*[2]]
+3.236
+
+[P117 section=1 table=3 row=3 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[7]/*[2]]
+3.223
+
+[P118 section=1 table=3 row=3 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[8]/*[2]]
+3.229
+
+[P119 section=1 table=3 row=3 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[9]/*[2]]
+3.332
+
+[P120 section=1 table=3 row=3 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[3]/w:tc[10]/*[2]]
+3.346
+
+[P121 section=1 table=3 row=4 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[1]/*[2]]
+3
+
+[P122 section=1 table=3 row=4 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[2]/*[2]]
+0.003
+
+[P123 section=1 table=3 row=4 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[3]/*[2]]
+0.003
+
+[P124 section=1 table=3 row=4 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[4]/*[2]]
+3.144
+
+[P125 section=1 table=3 row=4 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[5]/*[2]]
+3.217
+
+[P126 section=1 table=3 row=4 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[6]/*[2]]
+3.290
+
+[P127 section=1 table=3 row=4 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[7]/*[2]]
+3.297
+
+[P128 section=1 table=3 row=4 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[8]/*[2]]
+3.318
+
+[P129 section=1 table=3 row=4 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[9]/*[2]]
+3.364
+
+[P130 section=1 table=3 row=4 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[4]/w:tc[10]/*[2]]
+3.334
+
+[P131 section=1 table=3 row=5 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[1]/*[2]]
+4
+
+[P132 section=1 table=3 row=5 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[2]/*[2]]
+0.003
+
+[P133 section=1 table=3 row=5 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[3]/*[2]]
+0.003
+
+[P134 section=1 table=3 row=5 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[4]/*[2]]
+3.088
+
+[P135 section=1 table=3 row=5 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[5]/*[2]]
+3.255
+
+[P136 section=1 table=3 row=5 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[6]/*[2]]
+3.287
+
+[P137 section=1 table=3 row=5 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[7]/*[2]]
+3.332
+
+[P138 section=1 table=3 row=5 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[8]/*[2]]
+3.334
+
+[P139 section=1 table=3 row=5 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[9]/*[2]]
+3.339
+
+[P140 section=1 table=3 row=5 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[5]/w:tc[10]/*[2]]
+3.330
+
+[P141 section=1 table=3 row=6 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[1]/*[2]]
+5
+
+[P142 section=1 table=3 row=6 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[2]/*[2]]
+0.004
+
+[P143 section=1 table=3 row=6 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[3]/*[2]]
+0.003
+
+[P144 section=1 table=3 row=6 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[4]/*[2]]
+3.131
+
+[P145 section=1 table=3 row=6 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[5]/*[2]]
+3.293
+
+[P146 section=1 table=3 row=6 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[6]/*[2]]
+3.290
+
+[P147 section=1 table=3 row=6 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[7]/*[2]]
+3.326
+
+[P148 section=1 table=3 row=6 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[8]/*[2]]
+3.337
+
+[P149 section=1 table=3 row=6 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[9]/*[2]]
+3.379
+
+[P150 section=1 table=3 row=6 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[6]/w:tc[10]/*[2]]
+3.378
+
+[P151 section=1 table=3 row=7 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[1]/*[2]]
+平均值
+
+[P152 section=1 table=3 row=7 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[2]/*[2]]
+0.003
+
+[P153 section=1 table=3 row=7 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[3]/*[2]]
+0.003
+
+[P154 section=1 table=3 row=7 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[4]/*[2]]
+3.078
+
+[P155 section=1 table=3 row=7 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[5]/*[2]]
+3.220
+
+[P156 section=1 table=3 row=7 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[6]/*[2]]
+3.258
+
+[P157 section=1 table=3 row=7 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[7]/*[2]]
+3.266
+
+[P158 section=1 table=3 row=7 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[8]/*[2]]
+3.274
+
+[P159 section=1 table=3 row=7 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[9]/*[2]]
+3.331
+
+[P160 section=1 table=3 row=7 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[12]/w:tr[7]/w:tc[10]/*[2]]
+3.333
+
+[P161 section=1 table=2 row=4 cell=1 loc=9/4/1/13 spacing=@v8 align=null]
+<empty/>
+
+[P162 section=1 table=4 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[1]/*[2]]
+高压（V）
+
+[P163 section=1 table=4 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[2]/*[2]]
+450
+
+[P164 section=1 table=4 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[3]/*[2]]
+500
+
+[P165 section=1 table=4 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[4]/*[2]]
+550
+
+[P166 section=1 table=4 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[5]/*[2]]
+600
+
+[P167 section=1 table=4 row=1 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[6]/*[2]]
+650
+
+[P168 section=1 table=4 row=1 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[7]/*[2]]
+700
+
+[P169 section=1 table=4 row=1 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[8]/*[2]]
+800
+
+[P170 section=1 table=4 row=1 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[9]/*[2]]
+900
+
+[P171 section=1 table=4 row=1 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[10]/*[2]]
+950
+
+[P172 section=1 table=4 row=1 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[1]/w:tc[11]/*[2]]
+1000
+
+[P173 section=1 table=4 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[1]/*[2]]
+1
+
+[P174 section=1 table=4 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[2]/*[2]]
+3.226
+
+[P175 section=1 table=4 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[3]/*[2]]
+3.273
+
+[P176 section=1 table=4 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[4]/*[2]]
+3.233
+
+[P177 section=1 table=4 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[5]/*[2]]
+3.255
+
+[P178 section=1 table=4 row=2 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[6]/*[2]]
+3.347
+
+[P179 section=1 table=4 row=2 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[7]/*[2]]
+3.359
+
+[P180 section=1 table=4 row=2 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[8]/*[2]]
+3.317
+
+[P181 section=1 table=4 row=2 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[9]/*[2]]
+3.362
+
+[P182 section=1 table=4 row=2 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[10]/*[2]]
+3.526
+
+[P183 section=1 table=4 row=2 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[2]/w:tc[11]/*[2]]
+77.494
+
+[P184 section=1 table=4 row=3 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[1]/*[2]]
+2
+
+[P185 section=1 table=4 row=3 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[2]/*[2]]
+3.342
+
+[P186 section=1 table=4 row=3 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[3]/*[2]]
+3.338
+
+[P187 section=1 table=4 row=3 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[4]/*[2]]
+3.332
+
+[P188 section=1 table=4 row=3 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[5]/*[2]]
+3.329
+
+[P189 section=1 table=4 row=3 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[6]/*[2]]
+3.400
+
+[P190 section=1 table=4 row=3 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[7]/*[2]]
+3.383
+
+[P191 section=1 table=4 row=3 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[8]/*[2]]
+3.392
+
+[P192 section=1 table=4 row=3 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[9]/*[2]]
+3.349
+
+[P193 section=1 table=4 row=3 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[10]/*[2]]
+3.350
+
+[P194 section=1 table=4 row=3 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[3]/w:tc[11]/*[2]]
+—
+
+[P195 section=1 table=4 row=4 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[1]/*[2]]
+3
+
+[P196 section=1 table=4 row=4 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[2]/*[2]]
+3.734
+
+[P197 section=1 table=4 row=4 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[3]/*[2]]
+3.358
+
+[P198 section=1 table=4 row=4 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[4]/*[2]]
+3.362
+
+[P199 section=1 table=4 row=4 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[5]/*[2]]
+3.361
+
+[P200 section=1 table=4 row=4 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[6]/*[2]]
+3.376
+
+[P201 section=1 table=4 row=4 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[7]/*[2]]
+3.378
+
+[P202 section=1 table=4 row=4 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[8]/*[2]]
+3.370
+
+[P203 section=1 table=4 row=4 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[9]/*[2]]
+3.362
+
+[P204 section=1 table=4 row=4 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[10]/*[2]]
+3.495
+
+[P205 section=1 table=4 row=4 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[4]/w:tc[11]/*[2]]
+—
+
+[P206 section=1 table=4 row=5 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[1]/*[2]]
+4
+
+[P207 section=1 table=4 row=5 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[2]/*[2]]
+3.371
+
+[P208 section=1 table=4 row=5 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[3]/*[2]]
+3.423
+
+[P209 section=1 table=4 row=5 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[4]/*[2]]
+3.390
+
+[P210 section=1 table=4 row=5 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[5]/*[2]]
+3.395
+
+[P211 section=1 table=4 row=5 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[6]/*[2]]
+3.466
+
+[P212 section=1 table=4 row=5 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[7]/*[2]]
+3.437
+
+[P213 section=1 table=4 row=5 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[8]/*[2]]
+3.451
+
+[P214 section=1 table=4 row=5 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[9]/*[2]]
+3.546
+
+[P215 section=1 table=4 row=5 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[10]/*[2]]
+3.429
+
+[P216 section=1 table=4 row=5 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[5]/w:tc[11]/*[2]]
+—
+
+[P217 section=1 table=4 row=6 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[1]/*[2]]
+5
+
+[P218 section=1 table=4 row=6 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[2]/*[2]]
+3.376
+
+[P219 section=1 table=4 row=6 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[3]/*[2]]
+3.421
+
+[P220 section=1 table=4 row=6 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[4]/*[2]]
+3.378
+
+[P221 section=1 table=4 row=6 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[5]/*[2]]
+3.387
+
+[P222 section=1 table=4 row=6 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[6]/*[2]]
+3.413
+
+[P223 section=1 table=4 row=6 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[7]/*[2]]
+3.451
+
+[P224 section=1 table=4 row=6 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[8]/*[2]]
+3.438
+
+[P225 section=1 table=4 row=6 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[9]/*[2]]
+3.415
+
+[P226 section=1 table=4 row=6 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[10]/*[2]]
+3.386
+
+[P227 section=1 table=4 row=6 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[6]/w:tc[11]/*[2]]
+—
+
+[P228 section=1 table=4 row=7 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[1]/*[2]]
+平均值
+
+[P229 section=1 table=4 row=7 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[2]/*[2]]
+3.410
+
+[P230 section=1 table=4 row=7 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[3]/*[2]]
+3.363
+
+[P231 section=1 table=4 row=7 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[4]/*[2]]
+3.339
+
+[P232 section=1 table=4 row=7 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[5]/*[2]]
+3.345
+
+[P233 section=1 table=4 row=7 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[6]/*[2]]
+3.400
+
+[P234 section=1 table=4 row=7 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[7]/*[2]]
+3.402
+
+[P235 section=1 table=4 row=7 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[8]/*[2]]
+3.394
+
+[P236 section=1 table=4 row=7 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[9]/*[2]]
+3.407
+
+[P237 section=1 table=4 row=7 cell=10 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[10]/*[2]]
+3.437
+
+[P238 section=1 table=4 row=7 cell=11 loc=*[9]/w:tr[4]/w:tc[1]/*[14]/w:tr[7]/w:tc[11]/*[2]]
+77.494
+
+[P239 section=1 table=2 row=4 cell=1 loc=9/4/1/15 spacing=null align=null]
+<empty/>
+
+[P240 section=1 table=2 row=4 cell=1 loc=9/4/1/16 spacing=@v5 align=null]
+实验二：使用示波器观测G-M计数管输出信号随高压变化的关系
+
+[P241 section=1 table=2 row=4 cell=1 loc=9/4/1/17 spacing=@v6 align=null]
+1.实验步骤
+
+[P242 section=1 table=2 row=4 cell=1 loc=9/4/1/18 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）按信号流向依次连接放射源、G-M计数管、前置放大器和一体化定标器，并把前置放大器的输出信号接到示波器输入端。
+
+[P243 section=1 table=2 row=4 cell=1 loc=9/4/1/19 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）确认接线无误后开启各仪器电源进行预热，先将高压设定在较低的起始值。
+
+[P244 section=1 table=2 row=4 cell=1 loc=9/4/1/20 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）放射源位置保持不动，调整示波器使脉冲波形清晰显示，观察并记录波形与幅度特征；每次测量15 s，同一高压重复测量5次后取平均。
+
+[P245 section=1 table=2 row=4 cell=1 loc=9/4/1/21 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）在计数管允许的电压范围内缓慢升高高压，全程留意示波器上脉冲幅度和波形的变化，总结信号随高压改变的规律。
+
+[P246 section=1 table=2 row=4 cell=1 loc=9/4/1/22 indent={"firstLine":"480"} spacing=@v5 align=null]
+（5）维持高压不变，换用另一种放射源，比较两种源输出脉冲幅度的异同。
+
+[P247 section=1 table=2 row=4 cell=1 loc=9/4/1/23 indent={"firstLine":"480"} spacing=@v5 align=null]
+（6）观察结束后把高压缓慢降到零，按顺序关闭各仪器电源，并整理好实验装置。
+
+[P248 section=1 table=2 row=4 cell=1 loc=9/4/1/24 spacing=@v6 align=null]
+2.数据记录
+
+[P249 section=1 table=2 row=4 cell=1 loc=9/4/1/25 spacing=@v7]
+表2示波器观察气体探测器输出信号记录表（放射源137Cs，信号幅度单位：V）
+
+[P250 section=1 table=5 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[1]/*[2]]
+电压（V）
+
+[P251 section=1 table=5 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[2]/*[2]]
+750
+
+[P252 section=1 table=5 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[3]/*[2]]
+800
+
+[P253 section=1 table=5 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[4]/*[2]]
+850
+
+[P254 section=1 table=5 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[5]/*[2]]
+930
+
+[P255 section=1 table=5 row=1 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[6]/*[2]]
+950
+
+[P256 section=1 table=5 row=1 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[1]/w:tc[7]/*[2]]
+1000
+
+[P257 section=1 table=5 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[1]/*[2]]
+1
+
+[P258 section=1 table=5 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[2]/*[2]]
+2.48
+
+[P259 section=1 table=5 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[3]/*[2]]
+3.28
+
+[P260 section=1 table=5 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[4]/*[2]]
+4.00
+
+[P261 section=1 table=5 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[5]/*[2]]
+4.96
+
+[P262 section=1 table=5 row=2 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[6]/*[2]]
+6.32
+
+[P263 section=1 table=5 row=2 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[2]/w:tc[7]/*[2]]
+8.56
+
+[P264 section=1 table=5 row=3 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[1]/*[2]]
+2
+
+[P265 section=1 table=5 row=3 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[2]/*[2]]
+2.40
+
+[P266 section=1 table=5 row=3 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[3]/*[2]]
+3.20
+
+[P267 section=1 table=5 row=3 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[4]/*[2]]
+4.08
+
+[P268 section=1 table=5 row=3 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[5]/*[2]]
+4.88
+
+[P269 section=1 table=5 row=3 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[6]/*[2]]
+6.48
+
+[P270 section=1 table=5 row=3 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[3]/w:tc[7]/*[2]]
+8.56
+
+[P271 section=1 table=5 row=4 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[1]/*[2]]
+3
+
+[P272 section=1 table=5 row=4 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[2]/*[2]]
+2.48
+
+[P273 section=1 table=5 row=4 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[3]/*[2]]
+3.20
+
+[P274 section=1 table=5 row=4 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[4]/*[2]]
+4.00
+
+[P275 section=1 table=5 row=4 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[5]/*[2]]
+4.96
+
+[P276 section=1 table=5 row=4 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[6]/*[2]]
+6.24
+
+[P277 section=1 table=5 row=4 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[4]/w:tc[7]/*[2]]
+8.80
+
+[P278 section=1 table=5 row=5 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[1]/*[2]]
+4
+
+[P279 section=1 table=5 row=5 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[2]/*[2]]
+2.40
+
+[P280 section=1 table=5 row=5 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[3]/*[2]]
+3.20
+
+[P281 section=1 table=5 row=5 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[4]/*[2]]
+4.00
+
+[P282 section=1 table=5 row=5 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[5]/*[2]]
+4.88
+
+[P283 section=1 table=5 row=5 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[6]/*[2]]
+6.48
+
+[P284 section=1 table=5 row=5 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[5]/w:tc[7]/*[2]]
+8.40
+
+[P285 section=1 table=5 row=6 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[1]/*[2]]
+5
+
+[P286 section=1 table=5 row=6 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[2]/*[2]]
+2.48
+
+[P287 section=1 table=5 row=6 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[3]/*[2]]
+3.20
+
+[P288 section=1 table=5 row=6 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[4]/*[2]]
+3.92
+
+[P289 section=1 table=5 row=6 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[5]/*[2]]
+4.88
+
+[P290 section=1 table=5 row=6 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[6]/*[2]]
+6.96
+
+[P291 section=1 table=5 row=6 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[6]/w:tc[7]/*[2]]
+8.32
+
+[P292 section=1 table=5 row=7 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[1]/*[2]]
+平均值
+
+[P293 section=1 table=5 row=7 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[2]/*[2]]
+2.45
+
+[P294 section=1 table=5 row=7 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[3]/*[2]]
+3.22
+
+[P295 section=1 table=5 row=7 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[4]/*[2]]
+4.00
+
+[P296 section=1 table=5 row=7 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[5]/*[2]]
+4.91
+
+[P297 section=1 table=5 row=7 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[6]/*[2]]
+6.50
+
+[P298 section=1 table=5 row=7 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[26]/w:tr[7]/w:tc[7]/*[2]]
+8.53
+
+[P299 section=1 table=2 row=4 cell=1 loc=9/4/1/27 spacing=null align=null]
+<empty/>
+
+[P300 section=1 table=2 row=4 cell=1 loc=9/4/1/28 spacing=@v8 align=null]
+<empty/>
+
+[P301 section=1 table=2 row=4 cell=1 loc=9/4/1/29 spacing=@v7]
+表3示波器观察气体探测器输出信号记录表（放射源60Co，信号幅度单位：V）
+
+[P302 section=1 table=6 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[1]/*[2]]
+电压（V）
+
+[P303 section=1 table=6 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[2]/*[2]]
+750
+
+[P304 section=1 table=6 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[3]/*[2]]
+800
+
+[P305 section=1 table=6 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[4]/*[2]]
+850
+
+[P306 section=1 table=6 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[5]/*[2]]
+900
+
+[P307 section=1 table=6 row=1 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[6]/*[2]]
+950
+
+[P308 section=1 table=6 row=1 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[1]/w:tc[7]/*[2]]
+1000
+
+[P309 section=1 table=6 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[1]/*[2]]
+1
+
+[P310 section=1 table=6 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[2]/*[2]]
+2.08
+
+[P311 section=1 table=6 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[3]/*[2]]
+3.28
+
+[P312 section=1 table=6 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[4]/*[2]]
+4.00
+
+[P313 section=1 table=6 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[5]/*[2]]
+4.88
+
+[P314 section=1 table=6 row=2 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[6]/*[2]]
+6.16
+
+[P315 section=1 table=6 row=2 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[2]/w:tc[7]/*[2]]
+8.88
+
+[P316 section=1 table=6 row=3 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[1]/*[2]]
+2
+
+[P317 section=1 table=6 row=3 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[2]/*[2]]
+2.00
+
+[P318 section=1 table=6 row=3 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[3]/*[2]]
+3.20
+
+[P319 section=1 table=6 row=3 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[4]/*[2]]
+3.92
+
+[P320 section=1 table=6 row=3 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[5]/*[2]]
+4.88
+
+[P321 section=1 table=6 row=3 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[6]/*[2]]
+6.24
+
+[P322 section=1 table=6 row=3 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[3]/w:tc[7]/*[2]]
+8.24
+
+[P323 section=1 table=6 row=4 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[1]/*[2]]
+3
+
+[P324 section=1 table=6 row=4 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[2]/*[2]]
+2.08
+
+[P325 section=1 table=6 row=4 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[3]/*[2]]
+3.12
+
+[P326 section=1 table=6 row=4 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[4]/*[2]]
+3.92
+
+[P327 section=1 table=6 row=4 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[5]/*[2]]
+4.88
+
+[P328 section=1 table=6 row=4 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[6]/*[2]]
+6.16
+
+[P329 section=1 table=6 row=4 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[4]/w:tc[7]/*[2]]
+8.24
+
+[P330 section=1 table=6 row=5 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[1]/*[2]]
+4
+
+[P331 section=1 table=6 row=5 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[2]/*[2]]
+2.08
+
+[P332 section=1 table=6 row=5 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[3]/*[2]]
+3.12
+
+[P333 section=1 table=6 row=5 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[4]/*[2]]
+3.92
+
+[P334 section=1 table=6 row=5 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[5]/*[2]]
+4.88
+
+[P335 section=1 table=6 row=5 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[6]/*[2]]
+6.40
+
+[P336 section=1 table=6 row=5 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[5]/w:tc[7]/*[2]]
+8.08
+
+[P337 section=1 table=6 row=6 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[1]/*[2]]
+5
+
+[P338 section=1 table=6 row=6 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[2]/*[2]]
+2.08
+
+[P339 section=1 table=6 row=6 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[3]/*[2]]
+3.12
+
+[P340 section=1 table=6 row=6 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[4]/*[2]]
+3.92
+
+[P341 section=1 table=6 row=6 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[5]/*[2]]
+4.80
+
+[P342 section=1 table=6 row=6 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[6]/*[2]]
+6.08
+
+[P343 section=1 table=6 row=6 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[6]/w:tc[7]/*[2]]
+8.72
+
+[P344 section=1 table=6 row=7 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[1]/*[2]]
+平均值
+
+[P345 section=1 table=6 row=7 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[2]/*[2]]
+2.06
+
+[P346 section=1 table=6 row=7 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[3]/*[2]]
+3.17
+
+[P347 section=1 table=6 row=7 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[4]/*[2]]
+3.94
+
+[P348 section=1 table=6 row=7 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[5]/*[2]]
+4.86
+
+[P349 section=1 table=6 row=7 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[6]/*[2]]
+6.21
+
+[P350 section=1 table=6 row=7 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[30]/w:tr[7]/w:tc[7]/*[2]]
+8.43
+
+[P351 section=1 table=2 row=4 cell=1 loc=9/4/1/31 spacing=null align=null]
+<empty/>
+
+[P352 section=1 table=2 row=4 cell=1 loc=9/4/1/32 spacing=@v5 align=null]
+实验三：使用多道分析器测量G-M计数管输出（微分）脉冲幅度谱
+
+[P353 section=1 table=2 row=4 cell=1 loc=9/4/1/33 spacing=@v6 align=null]
+1.实验步骤
+
+[P354 section=1 table=2 row=4 cell=1 loc=9/4/1/34 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）连接放射源、G-M计数管、前置放大器、多道分析器及计算机，接好后逐一检查线路是否正确。
+
+[P355 section=1 table=2 row=4 cell=1 loc=9/4/1/35 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）打开仪器预热，将G-M管调到正常工作高压，随后启动多道分析器开始采集脉冲幅度谱。
+
+[P356 section=1 table=2 row=4 cell=1 loc=9/4/1/36 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）待谱形稳定后将谱图保存，并记下此时谱峰所在的中心道址。
+
+[P357 section=1 table=2 row=4 cell=1 loc=9/4/1/37 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）其他条件保持不变，仅把工作高压小幅调高，重新采集并保存幅度谱，比较前后峰位的变化。
+
+[P358 section=1 table=2 row=4 cell=1 loc=9/4/1/38 indent={"firstLine":"480"} spacing=@v5 align=null]
+（5）把高压恢复到初始值，换用能量不同的γ放射源后再次采集，观察谱峰位置有无变化。
+
+[P359 section=1 table=2 row=4 cell=1 loc=9/4/1/39 indent={"firstLine":"480"} spacing=@v5 align=null]
+（6）采集完成后停止多道测量，将高压缓慢归零并关闭仪器、整理装置，最后对各谱形的规律进行对比分析。
+
+[P360 section=1 table=2 row=4 cell=1 loc=9/4/1/40 spacing=@v6 align=null]
+2.数据记录
+
+[P361 section=1 table=2 row=4 cell=1 loc=9/4/1/41 spacing=@v7]
+表4气体探测器输出脉冲幅度谱峰位道址随高压的变化记录表（放射源60Co）
+
+[P362 section=1 table=7 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[1]/w:tc[1]/*[2]]
+高压（V）
+
+[P363 section=1 table=7 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[1]/w:tc[2]/*[2]]
+750
+
+[P364 section=1 table=7 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[1]/w:tc[3]/*[2]]
+800
+
+[P365 section=1 table=7 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[1]/w:tc[4]/*[2]]
+850
+
+[P366 section=1 table=7 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[1]/w:tc[5]/*[2]]
+900
+
+[P367 section=1 table=7 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[2]/w:tc[1]/*[2]]
+中心道址
+
+[P368 section=1 table=7 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[2]/w:tc[2]/*[2]]
+249
+
+[P369 section=1 table=7 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[2]/w:tc[3]/*[2]]
+398
+
+[P370 section=1 table=7 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[2]/w:tc[4]/*[2]]
+584
+
+[P371 section=1 table=7 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[42]/w:tr[2]/w:tc[5]/*[2]]
+789
+
+[P372 section=1 table=2 row=4 cell=1 loc=9/4/1/43 spacing=null align=null]
+<empty/>
+
+[P373 section=1 table=2 row=4 cell=1 loc=9/4/1/44 spacing=@v8 align=null]
+<empty/>
+
+[P374 section=1 table=2 row=4 cell=1 loc=9/4/1/45 spacing=@v7]
+表5气体探测器输出脉冲幅度谱峰位道址随高压的变化记录表（放射源137Cs）
+
+[P375 section=1 table=8 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[1]/w:tc[1]/*[2]]
+高压（V）
+
+[P376 section=1 table=8 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[1]/w:tc[2]/*[2]]
+800
+
+[P377 section=1 table=8 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[1]/w:tc[3]/*[2]]
+850
+
+[P378 section=1 table=8 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[1]/w:tc[4]/*[2]]
+900
+
+[P379 section=1 table=8 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[2]/w:tc[1]/*[2]]
+中心道址
+
+[P380 section=1 table=8 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[2]/w:tc[2]/*[2]]
+379
+
+[P381 section=1 table=8 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[2]/w:tc[3]/*[2]]
+570
+
+[P382 section=1 table=8 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[46]/w:tr[2]/w:tc[4]/*[2]]
+781
+
+[P383 section=1 table=2 row=4 cell=1 loc=9/4/1/47 spacing=null align=null]
+<empty/>
+
+[P384 section=1 table=2 row=4 cell=1 loc=9/4/1/48 spacing=@v5 align=null]
+实验四：测量G-M计数管的坪曲线
+
+[P385 section=1 table=2 row=4 cell=1 loc=9/4/1/49 spacing=@v6 align=null]
+1.实验步骤
+
+[P386 section=1 table=2 row=4 cell=1 loc=9/4/1/50 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）按照实验要求连接放射源、G-M计数管、前置放大器与一体化定标器，并检查接线是否可靠。
+
+[P387 section=1 table=2 row=4 cell=1 loc=9/4/1/51 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）高压先设到低于起始电压的数值；为满足相对误差1/√N小于2%（即计数N大于2500）的要求，将每次定时计数的时间确定为13 s。
+
+[P388 section=1 table=2 row=4 cell=1 loc=9/4/1/52 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）以约30 V为间隔缓慢升高高压，每个电压点都进行一次定时计数并记录电压与计数，同一电压重复3次后取平均值。
+
+[P389 section=1 table=2 row=4 cell=1 loc=9/4/1/53 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）测量过程中密切关注计数率的变化，若发现计数率出现陡增，应立即下调高压，避免计数管因连续放电而受损。
+
+[P390 section=1 table=2 row=4 cell=1 loc=9/4/1/54 indent={"firstLine":"480"} spacing=@v5 align=null]
+（5）各点测量完成后，将高压缓慢调回零位并关闭仪器电源。
+
+[P391 section=1 table=2 row=4 cell=1 loc=9/4/1/55 indent={"firstLine":"480"} spacing=@v5 align=null]
+（6）依据测量结果绘制坪曲线，确定起始电压、坪长和坪斜，并据此选定合适的工作电压。
+
+[P392 section=1 table=2 row=4 cell=1 loc=9/4/1/56 spacing=@v6 align=null]
+2.数据记录
+
+[P393 section=1 table=2 row=4 cell=1 loc=9/4/1/57 spacing=@v7]
+表6气体探测器计数随工作电压的变化记录表
+
+[P394 section=1 table=9 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[1]/*[2]]
+高压（V）
+
+[P395 section=1 table=9 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[2]/*[2]]
+705
+
+[P396 section=1 table=9 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[3]/*[2]]
+730
+
+[P397 section=1 table=9 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[4]/*[2]]
+760
+
+[P398 section=1 table=9 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[5]/*[2]]
+790
+
+[P399 section=1 table=9 row=1 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[6]/*[2]]
+820
+
+[P400 section=1 table=9 row=1 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[7]/*[2]]
+850
+
+[P401 section=1 table=9 row=1 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[1]/w:tc[8]/*[2]]
+880
+
+[P402 section=1 table=9 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[1]/*[2]]
+1
+
+[P403 section=1 table=9 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[2]/*[2]]
+1706
+
+[P404 section=1 table=9 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[3]/*[2]]
+2264
+
+[P405 section=1 table=9 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[4]/*[2]]
+2786
+
+[P406 section=1 table=9 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[5]/*[2]]
+2902
+
+[P407 section=1 table=9 row=2 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[6]/*[2]]
+2983
+
+[P408 section=1 table=9 row=2 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[7]/*[2]]
+3057
+
+[P409 section=1 table=9 row=2 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[2]/w:tc[8]/*[2]]
+3156
+
+[P410 section=1 table=9 row=3 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[1]/*[2]]
+2
+
+[P411 section=1 table=9 row=3 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[2]/*[2]]
+—
+
+[P412 section=1 table=9 row=3 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[3]/*[2]]
+2410
+
+[P413 section=1 table=9 row=3 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[4]/*[2]]
+2680
+
+[P414 section=1 table=9 row=3 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[5]/*[2]]
+2900
+
+[P415 section=1 table=9 row=3 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[6]/*[2]]
+2899
+
+[P416 section=1 table=9 row=3 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[7]/*[2]]
+2993
+
+[P417 section=1 table=9 row=3 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[3]/w:tc[8]/*[2]]
+3070
+
+[P418 section=1 table=9 row=4 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[1]/*[2]]
+3
+
+[P419 section=1 table=9 row=4 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[2]/*[2]]
+—
+
+[P420 section=1 table=9 row=4 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[3]/*[2]]
+—
+
+[P421 section=1 table=9 row=4 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[4]/*[2]]
+2712
+
+[P422 section=1 table=9 row=4 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[5]/*[2]]
+2848
+
+[P423 section=1 table=9 row=4 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[6]/*[2]]
+3062
+
+[P424 section=1 table=9 row=4 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[7]/*[2]]
+2985
+
+[P425 section=1 table=9 row=4 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[4]/w:tc[8]/*[2]]
+3079
+
+[P426 section=1 table=9 row=5 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[1]/*[2]]
+平均值
+
+[P427 section=1 table=9 row=5 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[2]/*[2]]
+1706.00
+
+[P428 section=1 table=9 row=5 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[3]/*[2]]
+2337.00
+
+[P429 section=1 table=9 row=5 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[4]/*[2]]
+2726.00
+
+[P430 section=1 table=9 row=5 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[5]/*[2]]
+2883.33
+
+[P431 section=1 table=9 row=5 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[6]/*[2]]
+2981.33
+
+[P432 section=1 table=9 row=5 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[7]/*[2]]
+3011.67
+
+[P433 section=1 table=9 row=5 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[5]/w:tc[8]/*[2]]
+3101.67
+
+[P434 section=1 table=9 row=6 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[1]/*[2]]
+计数率（s⁻¹）
+
+[P435 section=1 table=9 row=6 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[2]/*[2]]
+131.23
+
+[P436 section=1 table=9 row=6 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[3]/*[2]]
+179.77
+
+[P437 section=1 table=9 row=6 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[4]/*[2]]
+209.69
+
+[P438 section=1 table=9 row=6 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[5]/*[2]]
+221.79
+
+[P439 section=1 table=9 row=6 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[6]/*[2]]
+229.33
+
+[P440 section=1 table=9 row=6 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[7]/*[2]]
+231.67
+
+[P441 section=1 table=9 row=6 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[58]/w:tr[6]/w:tc[8]/*[2]]
+238.59
+
+[P442 section=1 table=2 row=4 cell=1 loc=9/4/1/59 spacing=null align=null]
+<empty/>
+
+[P443 section=1 table=2 row=4 cell=1 loc=9/4/1/60 spacing=@v8 align=null]
+<empty/>
+
+[P444 section=1 table=10 row=1 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[1]/*[2]]
+高压（V）
+
+[P445 section=1 table=10 row=1 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[2]/*[2]]
+910
+
+[P446 section=1 table=10 row=1 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[3]/*[2]]
+940
+
+[P447 section=1 table=10 row=1 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[4]/*[2]]
+970
+
+[P448 section=1 table=10 row=1 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[5]/*[2]]
+1000
+
+[P449 section=1 table=10 row=1 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[6]/*[2]]
+1030
+
+[P450 section=1 table=10 row=1 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[7]/*[2]]
+1060
+
+[P451 section=1 table=10 row=1 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[8]/*[2]]
+1090
+
+[P452 section=1 table=10 row=1 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[1]/w:tc[9]/*[2]]
+1120
+
+[P453 section=1 table=10 row=2 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[1]/*[2]]
+1
+
+[P454 section=1 table=10 row=2 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[2]/*[2]]
+3165
+
+[P455 section=1 table=10 row=2 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[3]/*[2]]
+3135
+
+[P456 section=1 table=10 row=2 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[4]/*[2]]
+3195
+
+[P457 section=1 table=10 row=2 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[5]/*[2]]
+3282
+
+[P458 section=1 table=10 row=2 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[6]/*[2]]
+3283
+
+[P459 section=1 table=10 row=2 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[7]/*[2]]
+3429
+
+[P460 section=1 table=10 row=2 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[8]/*[2]]
+3615
+
+[P461 section=1 table=10 row=2 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[2]/w:tc[9]/*[2]]
+3629
+
+[P462 section=1 table=10 row=3 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[1]/*[2]]
+2
+
+[P463 section=1 table=10 row=3 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[2]/*[2]]
+3096
+
+[P464 section=1 table=10 row=3 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[3]/*[2]]
+3174
+
+[P465 section=1 table=10 row=3 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[4]/*[2]]
+3184
+
+[P466 section=1 table=10 row=3 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[5]/*[2]]
+3279
+
+[P467 section=1 table=10 row=3 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[6]/*[2]]
+3279
+
+[P468 section=1 table=10 row=3 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[7]/*[2]]
+3445
+
+[P469 section=1 table=10 row=3 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[8]/*[2]]
+3453
+
+[P470 section=1 table=10 row=3 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[3]/w:tc[9]/*[2]]
+3557
+
+[P471 section=1 table=10 row=4 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[1]/*[2]]
+3
+
+[P472 section=1 table=10 row=4 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[2]/*[2]]
+3066
+
+[P473 section=1 table=10 row=4 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[3]/*[2]]
+3125
+
+[P474 section=1 table=10 row=4 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[4]/*[2]]
+3178
+
+[P475 section=1 table=10 row=4 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[5]/*[2]]
+3235
+
+[P476 section=1 table=10 row=4 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[6]/*[2]]
+3357
+
+[P477 section=1 table=10 row=4 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[7]/*[2]]
+3312
+
+[P478 section=1 table=10 row=4 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[8]/*[2]]
+3499
+
+[P479 section=1 table=10 row=4 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[4]/w:tc[9]/*[2]]
+3632
+
+[P480 section=1 table=10 row=5 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[1]/*[2]]
+平均值
+
+[P481 section=1 table=10 row=5 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[2]/*[2]]
+3109.00
+
+[P482 section=1 table=10 row=5 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[3]/*[2]]
+3144.67
+
+[P483 section=1 table=10 row=5 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[4]/*[2]]
+3185.67
+
+[P484 section=1 table=10 row=5 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[5]/*[2]]
+3265.33
+
+[P485 section=1 table=10 row=5 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[6]/*[2]]
+3306.33
+
+[P486 section=1 table=10 row=5 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[7]/*[2]]
+3395.33
+
+[P487 section=1 table=10 row=5 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[8]/*[2]]
+3522.33
+
+[P488 section=1 table=10 row=5 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[5]/w:tc[9]/*[2]]
+3606.00
+
+[P489 section=1 table=10 row=6 cell=1 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[1]/*[2]]
+计数率（s⁻¹）
+
+[P490 section=1 table=10 row=6 cell=2 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[2]/*[2]]
+239.15
+
+[P491 section=1 table=10 row=6 cell=3 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[3]/*[2]]
+241.90
+
+[P492 section=1 table=10 row=6 cell=4 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[4]/*[2]]
+245.05
+
+[P493 section=1 table=10 row=6 cell=5 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[5]/*[2]]
+251.18
+
+[P494 section=1 table=10 row=6 cell=6 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[6]/*[2]]
+254.33
+
+[P495 section=1 table=10 row=6 cell=7 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[7]/*[2]]
+261.18
+
+[P496 section=1 table=10 row=6 cell=8 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[8]/*[2]]
+270.95
+
+[P497 section=1 table=10 row=6 cell=9 loc=*[9]/w:tr[4]/w:tc[1]/*[61]/w:tr[6]/w:tc[9]/*[2]]
+277.38
+
+[P498 section=1 table=2 row=4 cell=1 loc=9/4/1/62 spacing=null align=null]
+<empty/>
+
+[P499 section=1 table=2 row=4 cell=1 loc=9/4/1/63 spacing=@v5 align=null]
+实验五：BF3正比计数管测量中子的输出脉冲幅度谱
+
+[P500 section=1 table=2 row=4 cell=1 loc=9/4/1/64 spacing=@v6 align=null]
+1.实验步骤
+
+[P501 section=1 table=2 row=4 cell=1 loc=9/4/1/65 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）搭建由BF3正比计数管、前置放大器和一体化能谱仪（含高、低压电源，线性放大器、多道分析器及计算机）组成的测量系统，配合Am-Be中子源与聚乙烯慢化体，接好后检查连线。
+
+[P502 section=1 table=2 row=4 cell=1 loc=9/4/1/66 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）开启仪器并预热，把正比管的工作高压调整到合适数值。
+
+[P503 section=1 table=2 row=4 cell=1 loc=9/4/1/67 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）放置Am-Be中子源，启动多道分析器采集脉冲幅度谱，累计测量3600 s，待谱线稳定后保存图谱。
+
+[P504 section=1 table=2 row=4 cell=1 loc=9/4/1/68 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）观察谱中的双峰结构，联系10B俘获中子的核反应，指明两个峰各自对应的反应分支，并完成与脉冲幅度有关的计算。
+
+[P505 section=1 table=2 row=4 cell=1 loc=9/4/1/69 indent={"firstLine":"480"} spacing=@v5 align=null]
+（5）采集结束后停止多道测量，将高压归零、关闭仪器并整理装置。
+
+[P506 section=1 table=2 row=4 cell=1 loc=9/4/1/70 spacing=@v6 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"0","w:name":"_GoBack"},"location":"/w:document/w:body/w:tbl[2]/w:tr[4]/w:tc/w:p[61]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"0"},"location":"/w:document/w:body/w:tbl[2]/w:tr[4]/w:tc/w:p[61]/w:bookmarkEnd"}] align=null]
+2.数据记录
+
+[P507 section=1 table=2 row=4 cell=1 loc=9/4/1/71 indent={"firstLine":"480"} spacing=@v5 align=null]
+数据来源于文件“气体探测器认识—Am-Be-3600s.txt”，共1024道，测量时间3600 s，总计数5065697。
+
+[P508 section=1 table=2 row=5 cell=1 loc=9/5/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+数据分析及实验结果
+
+[P509 section=1 table=2 row=5 cell=1 loc=9/5/1/3 spacing=@v5 align=null]
+实验一：电离室饱和曲线测量
+
+[P510 section=1 table=2 row=5 cell=1 loc=9/5/1/4 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[3]/w:r/w:drawing"}]]
+<empty/>
+
+[P511 section=1 table=2 row=5 cell=1 loc=9/5/1/5 spacing=@v7]
+图1电离室输出电流随工作电压的关系曲线（饱和曲线）
+
+[P512 section=1 table=2 row=5 cell=1 loc=9/5/1/6 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[5]/w:r/w:drawing"}]]
+<empty/>
+
+[P513 section=1 table=2 row=5 cell=1 loc=9/5/1/7 spacing=@v7]
+图2电离室输出电流随工作电压的关系曲线（剔除1000 V点）
+
+[P514 section=1 table=2 row=5 cell=1 loc=9/5/1/8 indent={"firstLine":"480"} spacing=@v5 align=null]
+如图1所示，1000 V时电离室已进入正比区，对应的输出电流达77.494 pA，远大于其余各点，为更好观察曲线变化趋势，在图2中剔除该点。图2显示电离室的饱和曲线呈现先上升、后趋于平稳、再上升的趋势，分别对应电离室的复合区、饱和区和正比区。
+
+[P515 section=1 table=2 row=5 cell=1 loc=9/5/1/9 indent={"firstLine":"480"} spacing=@v5 align=null]
+在复合区，外加电场较弱，射线产生的电子-正离子漂移速度慢，大量离子在到达电极前发生复合，无法被收集。随着电压升高、电场变强，离子漂移速度加快，复合概率下降，被电极收集的离子对数目增多，因此电流不断增大。30 V、50 V时电流仅约0.003 pA，100 V时迅速升至3.078 pA。
+
+[P516 section=1 table=2 row=5 cell=1 loc=9/5/1/10 indent={"firstLine":"480"} spacing=@v5 align=null]
+在饱和区，电场足够强，射线在灵敏体积内产生的全部电子-离子对都能被电极有效收集，离子复合现象基本消失。继续升高电压，单位时间内产生的离子对总数不变，收集电流保持在约3.2～3.4 pA的恒定水平，即饱和电流，这是电离室的正常工作区间。
+
+[P517 section=1 table=2 row=5 cell=1 loc=9/5/1/11 indent={"firstLine":"480"} spacing=@v5 align=null]
+在正比区，电场强度进一步加强，初始电离的电子在漂移过程中获得足够能量，产生次级电离，形成电子雪崩，得到更多电子-离子对，电流显著增大，1000 V时电流骤增至77.494 pA。
+
+[P518 section=1 table=2 row=5 cell=1 loc=9/5/1/12 indent={"firstLine":"480"} spacing=@v5 align=null]
+取饱和区的前1/3～1/2作为电离室的工作电压范围。饱和区跨度约为100～950 V，跨度为950−100=850 V；下限（前1/3）为100+(1/3)×850≈383 V，上限（前1/2）为100+(1/2)×850=525 V，故电离室的工作电压区间约为383～525 V。
+
+[P519 section=1 table=2 row=5 cell=1 loc=9/5/1/13 spacing=@v5 align=null]
+实验二：使用示波器观测G-M计数管输出信号随高压变化的关系
+
+[P520 section=1 table=2 row=5 cell=1 loc=9/5/1/14 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[13]/w:r/w:drawing"}]]
+<empty/>
+
+[P521 section=1 table=2 row=5 cell=1 loc=9/5/1/15 spacing=@v7]
+图3 G-M计数管信号幅度随高压变化的关系曲线
+
+[P522 section=1 table=2 row=5 cell=1 loc=9/5/1/16 indent={"firstLine":"480"} spacing=@v5 align=null]
+由表2、表3记录的数据可以看到，信号幅度存在一定波动，这是因为G-M管死时间较长，正离子在阳极附近形成正离子鞘，在正离子尚未离开阳极到达阴极的回复时间内，测量到的信号幅度会比正常信号略低。
+
+[P523 section=1 table=2 row=5 cell=1 loc=9/5/1/17 indent={"firstLine":"480"} spacing=@v5 align=null]
+由图3可知，对于同一放射源，G-M计数管的脉冲信号幅度随工作电压升高而增大，这是因为电压升高使阳极附近电场变强，电子雪崩效应更强。以137Cs为例，信号幅度由750 V时的2.448 V增大到1000 V时的8.528 V。
+
+[P524 section=1 table=2 row=5 cell=1 loc=9/5/1/18 indent={"firstLine":"480"} spacing=@v5 align=null]
+在相同高压下，更换不同放射源，G-M管输出脉冲幅度基本一致（如950 V时137Cs为6.496 V、60Co为6.208 V，差异在测量涨落范围内）。这是由于G-M管为自持放电，脉冲幅度由雪崩放电过程决定，仅与工作电压和管子本身特性有关，与入射粒子的种类、能量以及引发的初级电离数量无关。
+
+[P525 section=1 table=2 row=5 cell=1 loc=9/5/1/19 spacing=@v5 align=null]
+实验三：使用多道分析器测量G-M计数管输出（微分）脉冲幅度谱
+
+[P526 section=1 table=2 row=5 cell=1 loc=9/5/1/20 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[19]/w:r/w:drawing"}]]
+<empty/>
+
+[P527 section=1 table=2 row=5 cell=1 loc=9/5/1/21 spacing=@v7]
+图4 脉冲幅度谱
+
+[P528 section=1 table=2 row=5 cell=1 loc=9/5/1/22 indent={"firstLine":"480"} spacing=@v5 align=null]
+由图4可见，各条件下的脉冲幅度谱均为狭窄的单峰。对同一放射源，谱峰的中心道址随工作高压升高而不断向高道方向移动，如60Co的峰位由800 V时的398道依次右移至850 V时的584道、900 V时的789道。这是因为高压升高后阳极附近电场增强，自持雪崩放电更加剧烈，单次放电输出的脉冲幅度变大，在多道谱上对应的道址随之增加。
+
+[P529 section=1 table=2 row=5 cell=1 loc=9/5/1/23 indent={"firstLine":"480"} spacing=@v5 align=null]
+在固定高压条件下更换不同放射源，得到的脉冲幅度谱峰位基本没有差异，如900 V时60Co为789道、137Cs为781道。这是由于G-M管工作在自持放电区，脉冲幅度由雪崩放电过程本身决定，只取决于工作电压与计数管自身特性，与入射粒子的种类、能量以及初级电离数量无关。
+
+[P530 section=1 table=2 row=5 cell=1 loc=9/5/1/24 spacing=@v5 align=null]
+实验四：测量G-M计数管的坪曲线
+
+[P531 section=1 table=2 row=5 cell=1 loc=9/5/1/25 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[24]/w:r/w:drawing"}]]
+<empty/>
+
+[P532 section=1 table=2 row=5 cell=1 loc=9/5/1/26 spacing=@v7]
+图5计数率随高压变化的曲线
+
+[P533 section=1 table=2 row=5 cell=1 loc=9/5/1/27 indent={"firstLine":"480"} spacing=@v5 align=null]
+由表6及图5可得，起始电压Vd约为705 V，低于该电压时计数为0、无法形成自持放电。705～760 V之间计数率由131.23 s⁻¹快速上升至209.69 s⁻¹，为计数管的起辉段。
+
+[P534 section=1 table=2 row=5 cell=1 loc=9/5/1/28 indent={"firstLine":"480"} spacing=@v5 align=null]
+坪区起点Vp取760 V，终点Vq取1090 V，坪长为Vq−Vp=1090−760=330 V。坪区内计数率随电压升高仅缓慢增加，由209.69 s⁻¹增至270.95 s⁻¹。
+
+[P535 section=1 table=2 row=5 cell=1 loc=9/5/1/29 indent={"firstLine":"480"} spacing=@v5 align=null]
+工作区间选择坪长的前1/3～1/2：下限为760+330×(1/3)=870 V，上限为760+330×(1/2)=925 V，故G-M管的推荐工作区间为870～925 V。
+
+[P536 section=1 table=2 row=5 cell=1 loc=9/5/1/30 spacing=@v5 align=null]
+坪斜按参考书式（2-2-1）计算：
+
+[P537 section=1 table=2 row=5 cell=1 loc=9/5/1/31 spacing=@v5 align=null]
+K=(nq−np)/[(1/2)(nq+np)]×100%×100/(Vq−Vp)=(270.95−209.69)/[(1/2)(270.95+209.69)]×100/330×100%≈7.72%/100伏。
+
+[P538 section=1 table=2 row=5 cell=1 loc=9/5/1/32 spacing=@v5 align=null]
+实验五：BF3正比计数管测量中子的输出脉冲幅度谱
+
+[P539 section=1 table=2 row=5 cell=1 loc=9/5/1/33 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[32]/w:r/w:drawing"}]]
+<empty/>
+
+[P540 section=1 table=2 row=5 cell=1 loc=9/5/1/34 spacing=@v7]
+图6 Am-Be中子源的脉冲幅度谱（对数纵坐标）
+
+[P541 section=1 table=2 row=5 cell=1 loc=9/5/1/35 indent={"firstLine":"480"} spacing=@v5 align=null]
+n+10B→α+7Li+2.792 MeV（6.1%）；n+10B→α+7mLi+2.31 MeV（93.9%）。Am-Be中子源测得的BF3正比管脉冲幅度谱如图6所示。
+
+[P542 section=1 table=2 row=5 cell=1 loc=9/5/1/36 indent={"firstLine":"480"} spacing=@v5 align=null]
+谱图靠近0道址处（约21道）存在一个较高的峰，该峰来源于环境γ射线，γ光子在探测器灵敏体积内沉积能量，形成γ本底信号。
+
+[P543 section=1 table=2 row=5 cell=1 loc=9/5/1/37 indent={"firstLine":"480"} spacing=@v5 align=null]
+在γ本底峰之后，谱上出现两段台阶状连续分布，这是管壁效应引起的。当中子与10B的核反应发生在靠近计数管管壁位置时，反应产生的α粒子或7Li反冲核会直接穿出管壁，无法在管内灵敏气体中完成全部能量沉积，探测器仅收集到另一种粒子的电离能量，从而形成台阶。
+
+[P544 section=1 table=2 row=5 cell=1 loc=9/5/1/38 indent={"firstLine":"480"} spacing=@v5 align=null]
+台阶结构之后的两个分立主峰分别对应10B(n,α)7Li反应的两个分支：激发态分支释放总能量2.31 MeV（峰位约420道），基态分支释放总能量2.792 MeV（峰位约511道）。正比管具有能量分辨能力，脉冲幅度正比于粒子沉积的能量，因此在谱上形成这两个特征峰。
+
+[P545 section=1 table=2 row=5 cell=1 loc=9/5/1/39 spacing=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl[2]/w:tr[5]/w:tc/w:p[38]/w:r/w:drawing"}]]
+<empty/>
+
+[P546 section=1 table=2 row=5 cell=1 loc=9/5/1/40 spacing=@v7]
+图7 Am-Be脉冲幅度谱双峰高斯拟合
+
+[P547 section=1 table=2 row=5 cell=1 loc=9/5/1/41 indent={"firstLine":"480"} spacing=@v5 align=null]
+对两个主峰分别进行高斯拟合（图7），得激发态峰中心420.17道、σ=12.77，基态峰中心513.66道、σ=14.30；两峰面积分别为2307356和135990，面积比约为94.43:5.57≈94:6，与核反应两个分支93.9%:6.1%的理论分支比高度吻合。
+
+[P548 section=1 table=2 row=5 cell=1 loc=9/5/1/42 indent={"firstLine":"480"} spacing=@v5 align=null]
+在主峰之后的高道址区域，是计数很低的高能拖尾，主要由脉冲堆积效应造成：短时间内先后发生两次核反应，两个脉冲叠加被识别为一个幅度更高的脉冲；同时叠加气体雪崩放大的统计涨落和微弱电子学噪声，因此在对数纵坐标上呈现缓慢下降的拖尾，该部分不对应中子核反应的特征能量。
+
+[P549 section=1 table=2 row=6 cell=1 loc=9/6/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+思考题
+
+[P550 section=1 table=2 row=6 cell=1 loc=9/6/1/3 spacing=@v6 align=null]
+（1）设一个粒子的能量为E，在气体中产生一对离子消耗的能量为ω。单位时间有n个粒子穿过电离室灵敏体积，若其能量全部消耗在此体积内，写出电离电流的表达式。
+
+[P551 section=1 table=2 row=6 cell=1 loc=9/6/1/4 indent={"firstLine":"480"} spacing=@v5 align=null]
+答：每个粒子在灵敏体积内产生的电子-离子对数为E/ω；单位时间内产生的离子对数为nE/ω。在饱和区这些离子对全部被电极收集，故电离电流为
+
+[P552 section=1 table=2 row=6 cell=1 loc=9/6/1/5 spacing=@v5]
+I=e·n·E/ω=neE/ω，
+
+[P553 section=1 table=2 row=6 cell=1 loc=9/6/1/6 indent={"firstLine":"480"} spacing=@v5 align=null]
+其中e为电子电荷。可见电离电流与粒子注量率n和粒子能量E成正比，与平均电离能ω成反比。
+
+[P554 section=1 table=2 row=6 cell=1 loc=9/6/1/7 spacing=@v6 align=null]
+（2）BF3正比计数管可否用来鉴别粒子的类型和能量？为什么？
+
+[P555 section=1 table=2 row=6 cell=1 loc=9/6/1/8 indent={"firstLine":"480"} spacing=@v5 align=null]
+答：可以鉴别粒子能量，但一般不能仅凭脉冲幅度鉴别粒子类型。
+
+[P556 section=1 table=2 row=6 cell=1 loc=9/6/1/9 indent={"firstLine":"480"} spacing=@v5 align=null]
+能量鉴别方面：正比管工作在正比区，气体放大倍数M在一定工作电压下为常数，输出脉冲幅度V∞=MNe/C0正比于原电离离子对数N，而N正比于入射粒子在灵敏体积内沉积的能量，因此通过脉冲幅度谱可以测定粒子能量。BF3管正是利用10B(n,α)7Li反应产物α和7Li的电离能间接确定中子能量，谱上的双峰即对应两个能量不同的反应分支。
+
+[P557 section=1 table=2 row=6 cell=1 loc=9/6/1/10 indent={"firstLine":"480"} spacing=@v5 align=null]
+粒子类型鉴别方面：脉冲幅度只取决于粒子在灵敏体积内沉积的能量，不同类型粒子若沉积能量相同，输出脉冲幅度也相同，故仅靠幅度无法区分粒子类型。若辅以脉冲形状甄别（不同粒子的比电离不同，雪崩扩展和脉冲上升时间存在差异）等手段，可在特定条件下实现有限的粒子类型鉴别。
+
+[P558 section=1 table=2 row=6 cell=1 loc=9/6/1/11 spacing=@v6 align=null]
+（3）分别阐述卤素管与有机管猝熄的机制与原理。
+
+[P559 section=1 table=2 row=6 cell=1 loc=9/6/1/12 indent={"firstLine":"480"} spacing=@v5 align=null]
+答：G-M管若只充单一惰性气体，放电产生的紫外光子会在阴极打出光电子、正离子到达阴极也会产生次级电子，从而引发连续放电，必须加入猝熄气体，分为有机管和卤素管两类。
+
+[P560 section=1 table=2 row=6 cell=1 loc=9/6/1/13 indent={"firstLine":"480"} spacing=@v5 align=null]
+有机管：在惰性气体（如Ar）中加入少量有机多原子分子（如乙醇、甲烷等）。一方面有机分子强烈吸收雪崩产生的紫外光子，阻止光子在阴极引发光电子；另一方面正离子鞘漂移过程中，惰性气体离子与有机分子碰撞发生电荷转移，到达阴极的是有机分子离子，其在阴极解离而不打出次级电子，放电因而终止。有机分子在猝熄中被不可逆地分解，无法还原，故有机管寿命有限，一般约10^8次计数。
+
+[P561 section=1 table=2 row=6 cell=1 loc=9/6/1/14 indent={"firstLine":"480"} spacing=@v5 align=null]
+卤素管：在惰性气体中加入少量卤素气体（Br2或Cl2）。其猝熄原理与有机管类似，即卤素分子吸收光子、经电荷转移后以卤素离子形式到达阴极并复合，不产生次级电子。区别在于卤素分子解离后能够重新复合还原，猝熄剂可循环使用，故卤素管寿命长、可耐受短暂的连续放电，且工作电压较低；其缺点是坪斜相对较大、坪特性稍差。
+
+[P562 section=1 table=2 row=7 cell=1 loc=9/7/1/2 style="12" indent={"firstLineChars":"0"} spacing=@v2 numbering=@v4 align=null]
+实验成果分析及建议
+
+[P563 section=1 table=2 row=7 cell=1 loc=9/7/1/3 spacing=@v6 align=null]
+1.实验成果
+
+[P564 section=1 table=2 row=7 cell=1 loc=9/7/1/4 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）测得电离室电流-电压饱和曲线，验证了复合区、饱和区、正比区的分区规律，确定饱和电流约3.3 pA、推荐工作电压区间约383～525 V。
+
+[P565 section=1 table=2 row=7 cell=1 loc=9/7/1/5 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）通过示波器和多道分析器观测G-M管输出，验证了脉冲幅度和峰位道址随高压升高而增大、与放射源种类和能量无关的特性。
+
+[P566 section=1 table=2 row=7 cell=1 loc=9/7/1/6 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）测得G-M管坪曲线，确定起始电压约705 V、坪长330 V、坪斜约7.72%/100伏、推荐工作区间870～925 V。
+
+[P567 section=1 table=2 row=7 cell=1 loc=9/7/1/7 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）测得BF3正比管Am-Be中子脉冲幅度谱，双峰高斯拟合面积比约94:6，与10B(n,α)7Li反应分支比93.9:6.1吻合，验证了正比管的能量分辨能力。
+
+[P568 section=1 table=2 row=7 cell=1 loc=9/7/1/8 spacing=@v6 align=null]
+2.改进建议
+
+[P569 section=1 table=2 row=7 cell=1 loc=9/7/1/9 indent={"firstLine":"480"} spacing=@v5 align=null]
+（1）测量时待读数充分稳定后再记录，增加重复测量次数，以减小读数涨落和正离子鞘回复效应带来的幅度波动。
+
+[P570 section=1 table=2 row=7 cell=1 loc=9/7/1/10 indent={"firstLine":"480"} spacing=@v5 align=null]
+（2）固定放射源位置并加强屏蔽，减少几何条件变化和环境本底对饱和电流、坪曲线计数的影响。
+
+[P571 section=1 table=2 row=7 cell=1 loc=9/7/1/11 indent={"firstLine":"480"} spacing=@v5 align=null]
+（3）坪曲线测量接近末端时应缓慢升压、密切监视计数，一旦计数率陡增立即下调高压，避免连续放电损坏计数管。
+
+[P572 section=1 table=2 row=7 cell=1 loc=9/7/1/12 indent={"firstLine":"480"} spacing=@v5 align=null]
+（4）适当延长中子谱测量时间或提高源强，可改善基态分支小峰（6.1%）的统计性，提高高斯拟合面积比的精度。
+
+[P573 section=1 loc=10 spacing={"line":"20","lineRule":"exact"} align=null]
+<empty/>

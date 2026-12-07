@@ -1,0 +1,183 @@
+# Dimension 3: inline run formatting
+source: D:\learn\辐射探测与测量课程资料\实验课\2-3闪烁探测器的认识\课堂笔记.docx
+syntax: [P<n> ...] starts a paragraph; each <r i=<n> loc=<path> ...> element is one source Run.
+defaults: font="eastAsia", size=12pt
+run_location_base: /w:document/w:body/
+text_policy: full text is emitted without truncation.
+omitted: repeated source_path; font, size, and paragraph style equal to defaults; raw XML; empty runs without text or semantic objects.
+notes: paragraph layout belongs to dimension 3; tabs, breaks, and symbols are preserved; script-specific font declarations equal to the default font are normalized.
+
+[P1 section=1 loc="/word/document.xml/w:body/*[1]"]
+<r i=1 loc="w:p[1]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>闪烁探测器的工作原理</r>
+
+[P2 section=1 loc="/word/document.xml/w:body/*[2]"]
+<r i=1 loc="w:p[2]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>闪烁体分类</r>
+
+[P3 section=1 loc="/word/document.xml/w:body/*[3]"]
+<r i=1 loc="w:p[3]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>碘化钠</r>
+
+[P4 section=1 loc="/word/document.xml/w:body/*[4]"]
+<r i=1 loc="w:p[4]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>塑闪</r>
+
+[P5 section=1 loc="/word/document.xml/w:body/*[5]"]
+<r i=1 loc="w:p[5]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>硫化锌 主要测重带电粒子 只能测计数 不能测能谱</r>
+
+[P6 section=1 loc="/word/document.xml/w:body/*[6]"]
+<r i=1 loc="w:p[6]/w:r[1]" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>液体：不能测重带电粒子，封装</r><r i=2 loc="w:p[6]/w:r[2]" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>
+</r><r i=3 loc="w:p[6]/w:r[3]" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>BGO 光产额低 能量分辨率差</r>
+
+[P7 section=1 loc="/word/document.xml/w:body/*[7]"]
+<r i=1 loc="w:p[7]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>溴化镧 能量分辨率高 2%-3% 成本高 本底高</r>
+
+[P8 section=1 loc="/word/document.xml/w:body/*[8]"]
+<r i=1 loc="w:p[8]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>GAGG 不潮解 </r>
+
+[P9 section=1 loc="/word/document.xml/w:body/*[9]"]
+<r i=1 loc="w:p[9]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>发射光谱</r>
+
+[P10 section=1 loc="/word/document.xml/w:body/*[10]"]
+<r i=1 loc="w:p[10]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>发射光谱为连续谱，要与光阴极的相匹配</r>
+
+[P11 section=1 loc="/word/document.xml/w:body/*[11]"]
+<r i=1 loc="w:p[11]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>闪烁体和光电倍增管之间加硅脂，减少全反射</r>
+
+[P12 section=1 loc="/word/document.xml/w:body/*[12]"]
+<r i=1 loc="w:p[12]/w:r" lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>温度对闪烁体的影响 能量线性 </r>
+
+[P13 section=1 loc="/word/document.xml/w:body/*[13]"]
+<r i=1 loc="w:p[13]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>闪烁体的选择</r>
+
+[P14 section=1 loc="/word/document.xml/w:body/*[14]"]
+<r i=1 loc="w:p[14]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>发射光谱和吸收光谱不重叠</r>
+
+[P16 section=1 loc="/word/document.xml/w:body/*[16]"]
+<r i=1 loc="w:p[16]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>光电倍增器件</r>
+
+[P18 section=1 loc="/word/document.xml/w:body/*[18]"]
+<r i=1 loc="w:p[18]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>光电倍增管</r>
+
+[P19 section=1 loc="/word/document.xml/w:body/*[19]"]
+<r i=1 loc="w:p[19]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>光阴极的光谱响应、放大倍数、暗电流和噪声（热电子，残余气体的激发和电离、工艺）</r>
+
+[P20 section=1 loc="/word/document.xml/w:body/*[20]"]
+<r i=1 loc="w:p[20]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>使用注意事项：遮光使用、光屏蔽、高压极性</r>
+
+[P21 section=1 loc="/word/document.xml/w:body/*[21]"]
+<r i=1 loc="w:p[21]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>环境影响：电磁场、温度、辐照</r>
+
+[P23 section=1 loc="/word/document.xml/w:body/*[23]"]
+<r i=1 loc="w:p[23]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>SIPM</r>
+
+[P24 section=1 loc="/word/document.xml/w:body/*[24]"]
+<r i=1 loc="w:p[24]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>磁场下几乎无影响</r>
+
+[P29 section=1 loc="/word/document.xml/w:body/*[29]"]
+<r i=1 loc="w:p[29]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>实验 常见闪烁体探测器的使用</r>
+
+[P30 section=1 loc="/word/document.xml/w:body/*[30]"]
+<r i=1 loc="w:p[30]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>碘化钠探测器</r>
+
+[P31 section=1 loc="/word/document.xml/w:body/*[31]"]
+<r i=1 loc="w:p[31]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>低压：前置放大器</r>
+
+[P32 section=1 loc="/word/document.xml/w:body/*[32]"]
+<r i=1 loc="w:p[32]/w:r" b=false lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>高压：光电倍增管</r>
+
+[P33 section=1 loc="/word/document.xml/w:body/*[33]"]
+<r i=1 loc="w:p[33]/w:r" font_hint="default" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"} drawings=[{"relationship_id":"rId4","relationship_ids":["rId4"],"target":"media/image1.jpeg","resolved_target":"word/media/image1.jpeg","targets":[{"relationship_id":"rId4","target":"media/image1.jpeg","resolved_target":"word/media/image1.jpeg","target_mode":null}],"name":"图片 1","alt_text":"5ddd267a535af61623c675ca0b7df51e","size_emu":{"cx":"3507740","cy":"2416175"},"positioning":"wp:inline","location":"/w:document/w:body/w:p[33]/w:r/w:drawing","xml":"<w:drawing xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpsCustomData=\"http://www.wps.cn/officeDocument/2013/wpsCustomData\"><wp:inline distT=\"0\" distB=\"0\" distL=\"114300\" distR=\"114300\"><wp:extent cx=\"3507740\" cy=\"2416175\"/><wp:effectExtent l=\"0\" t=\"0\" r=\"0\" b=\"0\"/><wp:docPr id=\"1\" name=\"图片 1\" descr=\"5ddd267a535af61623c675ca0b7df51e\"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" noChangeAspect=\"1\"/></wp:cNvGraphicFramePr><a:graphic xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:graphicData uri=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:pic xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:nvPicPr><pic:cNvPr id=\"1\" name=\"图片 1\" descr=\"5ddd267a535af61623c675ca0b7df51e\"/><pic:cNvPicPr><a:picLocks noChangeAspect=\"1\"/></pic:cNvPicPr></pic:nvPicPr><pic:blipFill><a:blip r:embed=\"rId4\"/><a:srcRect l=\"22048\" t=\"5077\" r=\"11398\" b=\"13410\"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"3507740\" cy=\"2416175\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing>"}]/>
+
+[P34 section=1 loc="/word/document.xml/w:body/*[34]"]
+<r i=1 loc="w:p[34]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>示波器观察信号</r>
+
+[P35 section=1 loc="/word/document.xml/w:body/*[35]"]
+<r i=1 loc="w:p[35]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>幅度有高有低（与盖革管相比）</r>
+
+[P36 section=1 loc="/word/document.xml/w:body/*[36]"]
+<r i=1 loc="w:p[36]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>宽度：几微秒</r>
+
+[P37 section=1 loc="/word/document.xml/w:body/*[37]"]
+<r i=1 loc="w:p[37]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>上升时间：几百纳秒</r>
+
+[P38 section=1 loc="/word/document.xml/w:body/*[38]"]
+<r i=1 loc="w:p[38]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>一体化能谱仪</r>
+
+[P39 section=1 loc="/word/document.xml/w:body/*[39]"]
+<r i=1 loc="w:p[39]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>实验一:不同高压下全谱计数的变化</r>
+
+[P40 section=1 loc="/word/document.xml/w:body/*[40]"]
+<r i=1 loc="w:p[40]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>10S</r>
+
+[P41 section=1 loc="/word/document.xml/w:body/*[41]"]
+<r i=1 loc="w:p[41]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>实验二</r>
+
+[P42 section=1 loc="/word/document.xml/w:body/*[42]"]
+<r i=1 loc="w:p[42]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>碘化钠-铯137</r>
+
+[P43 section=1 loc="/word/document.xml/w:body/*[43]"]
+<r i=1 loc="w:p[43]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>画图，说明每个峰都是什么</r>
+
+[P44 section=1 loc="/word/document.xml/w:body/*[44]"]
+<r i=1 loc="w:p[44]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>反散射峰 内转换电子的峰32KeV（最左侧）</r>
+
+[P45 section=1 loc="/word/document.xml/w:body/*[45]"]
+<r i=1 loc="w:p[45]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"} drawings=[{"relationship_id":"rId5","relationship_ids":["rId5"],"target":"media/image2.jpeg","resolved_target":"word/media/image2.jpeg","targets":[{"relationship_id":"rId5","target":"media/image2.jpeg","resolved_target":"word/media/image2.jpeg","target_mode":null}],"name":"图片 2","alt_text":"05f8f079f7109ff19563e6b3aa76a37a","size_emu":{"cx":"5270500","cy":"2964180"},"positioning":"wp:inline","location":"/w:document/w:body/w:p[45]/w:r/w:drawing","xml":"<w:drawing xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpsCustomData=\"http://www.wps.cn/officeDocument/2013/wpsCustomData\"><wp:inline distT=\"0\" distB=\"0\" distL=\"114300\" distR=\"114300\"><wp:extent cx=\"5270500\" cy=\"2964180\"/><wp:effectExtent l=\"0\" t=\"0\" r=\"0\" b=\"7620\"/><wp:docPr id=\"2\" name=\"图片 2\" descr=\"05f8f079f7109ff19563e6b3aa76a37a\"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" noChangeAspect=\"1\"/></wp:cNvGraphicFramePr><a:graphic xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:graphicData uri=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:pic xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:nvPicPr><pic:cNvPr id=\"2\" name=\"图片 2\" descr=\"05f8f079f7109ff19563e6b3aa76a37a\"/><pic:cNvPicPr><a:picLocks noChangeAspect=\"1\"/></pic:cNvPicPr></pic:nvPicPr><pic:blipFill><a:blip r:embed=\"rId5\"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"5270500\" cy=\"2964180\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing>"}]/>
+
+[P46 section=1 loc="/word/document.xml/w:body/*[46]"]
+<r i=1 loc="w:p[46]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>如果放到铅罐中，会产生一个80几kev的峰，是铅罐被激发，特征X射线</r>
+
+[P47 section=1 loc="/word/document.xml/w:body/*[47]"]
+<r i=1 loc="w:p[47]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"} drawings=[{"relationship_id":"rId6","relationship_ids":["rId6"],"target":"media/image3.jpeg","resolved_target":"word/media/image3.jpeg","targets":[{"relationship_id":"rId6","target":"media/image3.jpeg","resolved_target":"word/media/image3.jpeg","target_mode":null}],"name":"图片 3","alt_text":"5b69b03bd8d10b94122597e29510270f","size_emu":{"cx":"5269865","cy":"2964815"},"positioning":"wp:inline","location":"/w:document/w:body/w:p[47]/w:r/w:drawing","xml":"<w:drawing xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpsCustomData=\"http://www.wps.cn/officeDocument/2013/wpsCustomData\"><wp:inline distT=\"0\" distB=\"0\" distL=\"114300\" distR=\"114300\"><wp:extent cx=\"5269865\" cy=\"2964815\"/><wp:effectExtent l=\"0\" t=\"0\" r=\"635\" b=\"6985\"/><wp:docPr id=\"3\" name=\"图片 3\" descr=\"5b69b03bd8d10b94122597e29510270f\"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" noChangeAspect=\"1\"/></wp:cNvGraphicFramePr><a:graphic xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:graphicData uri=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:pic xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:nvPicPr><pic:cNvPr id=\"3\" name=\"图片 3\" descr=\"5b69b03bd8d10b94122597e29510270f\"/><pic:cNvPicPr><a:picLocks noChangeAspect=\"1\"/></pic:cNvPicPr></pic:nvPicPr><pic:blipFill><a:blip r:embed=\"rId6\"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"5269865\" cy=\"2964815\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing>"}]/>
+
+[P49 section=1 loc="/word/document.xml/w:body/*[49]"]
+<r i=1 loc="w:p[49]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>Co60</r>
+
+[P50 section=1 loc="/word/document.xml/w:body/*[50]"]
+<r i=1 loc="w:p[50]/w:r" font_hint="default" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"} drawings=[{"relationship_id":"rId7","relationship_ids":["rId7"],"target":"media/image4.jpeg","resolved_target":"word/media/image4.jpeg","targets":[{"relationship_id":"rId7","target":"media/image4.jpeg","resolved_target":"word/media/image4.jpeg","target_mode":null}],"name":"图片 4","alt_text":"b4edbf9807d580cea712f9b593b787bd","size_emu":{"cx":"5270500","cy":"2964180"},"positioning":"wp:inline","location":"/w:document/w:body/w:p[50]/w:r/w:drawing","xml":"<w:drawing xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpsCustomData=\"http://www.wps.cn/officeDocument/2013/wpsCustomData\"><wp:inline distT=\"0\" distB=\"0\" distL=\"114300\" distR=\"114300\"><wp:extent cx=\"5270500\" cy=\"2964180\"/><wp:effectExtent l=\"0\" t=\"0\" r=\"0\" b=\"7620\"/><wp:docPr id=\"4\" name=\"图片 4\" descr=\"b4edbf9807d580cea712f9b593b787bd\"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" noChangeAspect=\"1\"/></wp:cNvGraphicFramePr><a:graphic xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:graphicData uri=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:pic xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:nvPicPr><pic:cNvPr id=\"4\" name=\"图片 4\" descr=\"b4edbf9807d580cea712f9b593b787bd\"/><pic:cNvPicPr><a:picLocks noChangeAspect=\"1\"/></pic:cNvPicPr></pic:nvPicPr><pic:blipFill><a:blip r:embed=\"rId7\"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"5270500\" cy=\"2964180\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing>"}]/>
+
+[P52 section=1 loc="/word/document.xml/w:body/*[52]"]
+<r i=1 loc="w:p[52]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>Na22</r>
+
+[P53 section=1 loc="/word/document.xml/w:body/*[53]"]
+<r i=1 loc="w:p[53]/w:r" font_hint="default" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"} drawings=[{"relationship_id":"rId8","relationship_ids":["rId8"],"target":"media/image5.jpeg","resolved_target":"word/media/image5.jpeg","targets":[{"relationship_id":"rId8","target":"media/image5.jpeg","resolved_target":"word/media/image5.jpeg","target_mode":null}],"name":"图片 5","alt_text":"e0e21a1be36b2177573b5ecca2751504","size_emu":{"cx":"5269865","cy":"2964815"},"positioning":"wp:inline","location":"/w:document/w:body/w:p[53]/w:r/w:drawing","xml":"<w:drawing xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpsCustomData=\"http://www.wps.cn/officeDocument/2013/wpsCustomData\"><wp:inline distT=\"0\" distB=\"0\" distL=\"114300\" distR=\"114300\"><wp:extent cx=\"5269865\" cy=\"2964815\"/><wp:effectExtent l=\"0\" t=\"0\" r=\"635\" b=\"6985\"/><wp:docPr id=\"5\" name=\"图片 5\" descr=\"e0e21a1be36b2177573b5ecca2751504\"/><wp:cNvGraphicFramePr><a:graphicFrameLocks xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" noChangeAspect=\"1\"/></wp:cNvGraphicFramePr><a:graphic xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\"><a:graphicData uri=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:pic xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\"><pic:nvPicPr><pic:cNvPr id=\"5\" name=\"图片 5\" descr=\"e0e21a1be36b2177573b5ecca2751504\"/><pic:cNvPicPr><a:picLocks noChangeAspect=\"1\"/></pic:cNvPicPr></pic:nvPicPr><pic:blipFill><a:blip r:embed=\"rId8\"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"5269865\" cy=\"2964815\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing>"}]/>
+
+[P55 section=1 loc="/word/document.xml/w:body/*[55]"]
+<r i=1 loc="w:p[55]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>最右边的小峰，和峰</r>
+
+[P57 section=1 loc="/word/document.xml/w:body/*[57]"]
+<r i=1 loc="w:p[57]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>碘化钠的本底</r>
+
+[P59 section=1 loc="/word/document.xml/w:body/*[59]"]
+<r i=1 loc="w:p[59]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>溴化镧探测器</r>
+
+[P60 section=1 loc="/word/document.xml/w:body/*[60]"]
+<r i=1 loc="w:p[60]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>本底</r>
+
+[P61 section=1 loc="/word/document.xml/w:body/*[61]"]
+<r i=1 loc="w:p[61]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>探测器坏掉了</r>
+
+[P63 section=1 loc="/word/document.xml/w:body/*[63]"]
+<r i=1 loc="w:p[63]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>塑料闪烁器</r>
+
+[P64 section=1 loc="/word/document.xml/w:body/*[64]"]
+<r i=1 loc="w:p[64]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>中子和γ的甄别</r>
+
+[P65 section=1 loc="/word/document.xml/w:body/*[65]"]
+<r i=1 loc="w:p[65]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>电荷积分法</r>
+
+[P66 section=1 loc="/word/document.xml/w:body/*[66]"]
+<r i=1 loc="w:p[66]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>如何测中子能谱？</r>
+
+[P67 section=1 loc="/word/document.xml/w:body/*[67]"]
+<r i=1 loc="w:p[67]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>利用伴随的伽马进行标定</r>
+
+[P68 section=1 loc="/word/document.xml/w:body/*[68]"]
+<r i=1 loc="w:p[68]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>用塑闪测γ，没有全能峰，只有康普顿坪，用康普顿边缘进行能量标定</r>
+
+[P70 section=1 loc="/word/document.xml/w:body/*[70]"]
+<r i=1 loc="w:p[70]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>硫化锌</r>
+
+[P72 section=1 loc="/word/document.xml/w:body/*[72]"]
+<r i=1 loc="w:p[72]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>Am241</r>
+
+[P73 section=1 loc="/word/document.xml/w:body/*[73]"]
+<r i=1 loc="w:p[73]/w:r" b lang={"w:val":"en-US","w:eastAsia":"zh-CN"}>5.486 Mev 只能拿到计数</r>
